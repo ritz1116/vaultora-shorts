@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-07-google-ai-studio",
+  "format": "AI SECRET",
+  "title": "Google's AI playground most Gemini users never open 🧪 #Shorts",
+  "description": "Google AI Studio (aistudio.google.com) gives you more control over Gemini than the normal app. Free to use in the browser (unless you link a paid API key), available in India, 18+ only.\n\nHow: open aistudio.google.com → sign in → click Run settings (top right) → write System instructions, e.g. \"You are a strict editor. Reply in bullet points only.\" Every reply then follows those rules.\n\nCatch: on the free tier, Google may use your prompts to improve its products. Don't paste private data.\n\nFollow Vaultora for AI secrets nobody tells you.\n\n#AI #GoogleAIStudio #Gemini #GoogleAI #SystemPrompt #AITools #AISecrets #PromptEngineering",
+  "ig_caption": "Google's AI playground most Gemini users never open 🧪\n\n🌐 aistudio.google.com (free in the browser, 18+)\n⚙️ Run settings → System instructions\n✍️ \"You are a strict editor. Reply in bullet points only.\"\n➡️ Every reply follows your rules\n\n⚠️ Free tier: Google may use your prompts to improve its products. No private data!\n\nSave this & follow @the.vaultora 🔥\n\n#ai #googleaistudio #gemini #googleai #aitools #aisecrets #promptengineering #techtips",
+  "telegram_caption": "🧪 Google AI Studio: the Gemini playground most people never open\n\n1️⃣ Open aistudio.google.com and sign in (18+)\n2️⃣ Click Run settings (top right)\n3️⃣ Write System instructions, e.g. \"You are a strict editor. Reply in bullet points only.\"\n➡️ Every reply follows those rules.\n\n✅ Free in the browser, works in India\n⚠️ Free tier prompts may be used to improve Google products. Don't paste private data.\n\n📌 Save it and share it!",
+  "tags": [
+    "Google AI Studio",
+    "Gemini",
+    "system instructions",
+    "Google AI",
+    "AI tools",
+    "AI secrets",
+    "prompt engineering",
+    "Gemini tips"
+  ],
+  "factcheck": "Checked 1 Dec 2026. 'AI Studio usage remains free of charge unless users link a paid API key' (aistudio.google.com/docs/billing); India in supported regions (ai.google.dev/gemini-api/docs/available-regions, updated 22 Oct 2026); 'You must be 18 or older to use Google AI Studio' (aistudio.google.com/docs/troubleshoot-ai-studio). Run settings panel (tune icon, top-right) contains System Instructions (aistudio.google.com/docs/ai-studio-quickstart). Free tier: 'Used to improve our products: Yes' vs paid 'No' (ai.google.dev/gemini-api/docs/pricing). Not stated: which exact model versions are free and exact free limits (not clearly published), so script just says 'Gemini models'. Chat example is illustrative.",
+  "lines": [
+    {
+      "say": "There's a Google AI site most Gemini users never open, and it gives you far more control.",
+      "caption": "There's a Google AI site most Gemini users never open, and it gives you far more control.",
+      "visual": {
+        "type": "title",
+        "text": "Google *AI Studio*",
+        "sub": "aistudio.google.com"
+      }
+    },
+    {
+      "say": "It's Google AI Studio. Free in the browser, available in India, but you must be eighteen or older.",
+      "caption": "It's Google AI Studio: free in the browser, available in India, 18+ only.",
+      "visual": {
+        "type": "list",
+        "title": "AI Studio",
+        "items": [
+          "Free in browser",
+          "Works in India",
+          "18+ only"
+        ]
+      }
+    },
+    {
+      "say": "Open aistudio dot google dot com, sign in, and you land in a playground with Gemini models.",
+      "caption": "Open aistudio.google.com, sign in, and you land in a playground with Gemini models.",
+      "visual": {
+        "type": "prompt",
+        "label": "Open this",
+        "text": "aistudio.google.com"
+      }
+    },
+    {
+      "say": "Click Run settings, top right, and write System instructions, rules the AI follows in every reply.",
+      "caption": "Click Run settings (top right) → System instructions: rules the AI follows in every reply.",
+      "visual": {
+        "type": "prompt",
+        "label": "Run settings › System instructions",
+        "text": "You are a strict editor. Reply in bullet points only."
+      }
+    },
+    {
+      "say": "For example, you are a strict editor, reply in bullet points only. Now every answer follows that.",
+      "caption": "E.g. \"You are a strict editor. Reply in bullet points only.\" Every answer follows it.",
+      "visual": {
+        "type": "chat",
+        "you": "Fix: me and him goes to office daily",
+        "ai": "• He and I go to the office daily."
+      }
+    },
+    {
+      "say": "Set it once for repeat jobs, like editing, summaries, or turning notes into tables.",
+      "caption": "Set it once for repeat jobs: editing, summaries, turning notes into tables.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Editing",
+          "Summaries",
+          "Notes → tables"
+        ]
+      }
+    },
+    {
+      "say": "The catch. On the free tier, Google can use your prompts to improve its products, so never paste private data.",
+      "caption": "The catch: on the free tier, Google can use your prompts to improve its products. No private data.",
+      "visual": {
+        "type": "title",
+        "text": "Free = *your data*",
+        "sub": "used to improve Google products"
+      }
+    },
+    {
+      "say": "Follow Vaultora for the AI secrets nobody tells you.",
+      "caption": "Follow Vaultora for the AI secrets nobody tells you.",
+      "visual": {
+        "type": "cta",
+        "text": "AI secrets nobody tells you"
+      }
+    }
+  ]
+}

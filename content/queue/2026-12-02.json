@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-02-stop-ai-training",
+  "format": "AI HACK",
+  "title": "Stop ChatGPT, Gemini & Claude training on your chats 🔒 #Shorts",
+  "description": "Your chats can be used to train AI models. Here's how to switch that off:\n\nChatGPT: Settings → Data Controls → turn off \"Improve the model for everyone\"\nClaude: Settings → Privacy → turn off \"Help improve our AI models\"\nGemini (new control, rolling out since 16 Nov 2026): Gemini history → turn off \"Chat content including text & attachments\" (keeps your history, skips training)\n\nOne-off private chat: Temporary Chat (ChatGPT) or Incognito (Claude).\nNote: opting out isn't deletion. Gemini still keeps chats for about two months for safety.\n\nFollow Vaultora for the AI settings nobody tells you about.\n\n#AI #ChatGPT #Gemini #Claude #AIPrivacy #DataPrivacy #AITips #TechTips",
+  "ig_caption": "Stop AI training on your private chats 🔒\n\n✅ ChatGPT: Settings → Data Controls → \"Improve the model for everyone\" OFF\n✅ Claude: Settings → Privacy → \"Help improve our AI models\" OFF\n✅ Gemini (NEW): Gemini history → \"Chat content\" OFF (history stays, training stops)\n\n🕵️ One-off private chat: Temporary Chat / Incognito\n⚠️ Not deletion: Gemini still keeps chats ~2 months for safety\n\nSave this & follow @the.vaultora 🔥\n\n#ai #chatgpt #gemini #claude #aiprivacy #privacy #aitips #techtips",
+  "telegram_caption": "🔒 Stop ChatGPT, Gemini & Claude training on your chats\n\n1️⃣ ChatGPT: Settings → Data Controls → \"Improve the model for everyone\" OFF\n2️⃣ Claude: Settings → Privacy → \"Help improve our AI models\" OFF\n3️⃣ Gemini (new, rolling out): Gemini history → \"Chat content including text & attachments\" OFF\n\n🕵️ For one-off chats: Temporary Chat (ChatGPT) / Incognito (Claude)\n⚠️ It's not deletion: Gemini still keeps chats about two months.\n\n📌 Save it and share it!",
+  "tags": [
+    "AI privacy",
+    "ChatGPT settings",
+    "Gemini privacy",
+    "Claude privacy",
+    "AI training opt out",
+    "Temporary Chat",
+    "AI tips",
+    "AI hacks"
+  ],
+  "factcheck": "Checked 1 Dec 2026. ChatGPT: Settings > Data Controls > 'Improve the model for everyone' toggle; applies going forward; Temporary Chats not used for training, kept up to 30 days (help.openai.com Data Controls FAQ + Temporary Chat FAQ). Claude: Settings > Privacy > 'Help improve our AI models' toggle, Free/Pro/Max; Incognito chats never used for training (privacy.claude.com, updated 3 Aug 2026; support.claude.com). Gemini: Google blog 16 Nov 2026 'New chat history and training controls' — keep history while opting out of training, setting now 'Gemini history', rolling out globally 'in the coming weeks'; control 'Chat content including text & attachments' (on by default for 18+) (support.google.com/gemini/answer/13278892). Gemini Privacy Hub (FAQ updated 23 Nov 2026): chats kept about two months even with history off. Not stated: exact Gemini mobile path for the toggle, so script says 'open Gemini history'; we say it may not have reached everyone yet.",
+  "lines": [
+    {
+      "say": "Your chats with ChatGPT, Gemini and Claude can train their AI. Here's how to switch that off.",
+      "caption": "Your chats with ChatGPT, Gemini and Claude can train their AI. Here's how to switch it off.",
+      "visual": {
+        "type": "title",
+        "text": "Stop AI *training*",
+        "sub": "on your private chats"
+      }
+    },
+    {
+      "say": "In ChatGPT, open Settings, then Data Controls, and turn off Improve the model for everyone.",
+      "caption": "ChatGPT: Settings → Data Controls → turn off \"Improve the model for everyone\".",
+      "visual": {
+        "type": "prompt",
+        "label": "ChatGPT",
+        "text": "Settings › Data Controls › Improve the model: OFF"
+      }
+    },
+    {
+      "say": "In Claude, open Settings, then Privacy, and turn off Help improve our AI models.",
+      "caption": "Claude: Settings → Privacy → turn off \"Help improve our AI models\".",
+      "visual": {
+        "type": "prompt",
+        "label": "Claude",
+        "text": "Settings › Privacy › Help improve our AI models: OFF"
+      }
+    },
+    {
+      "say": "Gemini added a new control in November. Keep your chat history, but skip the training.",
+      "caption": "Gemini (new, Nov 2026): keep your chat history, but skip the training.",
+      "visual": {
+        "type": "title",
+        "text": "Gemini *new control*",
+        "sub": "keep history, skip training"
+      }
+    },
+    {
+      "say": "Open Gemini history and turn off Chat content. It's still rolling out, so check again if it's missing.",
+      "caption": "Open Gemini history → turn off \"Chat content\". Still rolling out, so check again if it's missing.",
+      "visual": {
+        "type": "prompt",
+        "label": "Gemini",
+        "text": "Gemini history › Chat content: OFF"
+      }
+    },
+    {
+      "say": "For a one off private chat, use Temporary Chat in ChatGPT, or Incognito in Claude. Neither is used for training.",
+      "caption": "One-off private chat? Temporary Chat (ChatGPT) or Incognito (Claude). Neither trains the AI.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Temporary Chat",
+          "Incognito"
+        ]
+      }
+    },
+    {
+      "say": "The honest catch. This isn't deletion. Gemini still keeps your chats for about two months, for safety checks.",
+      "caption": "The catch: this isn't deletion. Gemini still keeps chats for about 2 months for safety.",
+      "visual": {
+        "type": "stat",
+        "value": "~2 months",
+        "label": "Gemini still keeps chats"
+      }
+    },
+    {
+      "say": "Follow Vaultora for the AI settings nobody tells you about.",
+      "caption": "Follow Vaultora for the AI settings nobody tells you about.",
+      "visual": {
+        "type": "cta",
+        "text": "AI settings nobody shows you"
+      }
+    }
+  ]
+}

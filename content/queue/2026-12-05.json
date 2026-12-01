@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-05-deep-research-gemini-vs-chatgpt",
+  "format": "AI vs AI",
+  "title": "Deep Research: Gemini vs ChatGPT, which to use? 🔍 #Shorts",
+  "description": "Both Gemini and ChatGPT can research a topic for you and write a cited report.\n\nGemini: choose Deep Research in the chat box → Edit plan → Start research. Usually 5–10 minutes, export to Google Docs. Available without a paid plan, with usage limits (may be unavailable at high demand).\nChatGPT: + menu → Deep research (or type /Deepresearch). 5–30 minutes, download as Word or PDF. Free plan gets a limited allowance that resets every 30 days.\n\nAlways open the sources: both can still get facts wrong.\n\nFollow Vaultora to see which AI wins next.\n\n#AI #DeepResearch #Gemini #ChatGPT #AIResearch #AItools #AIvsAI #StudyTips",
+  "ig_caption": "Deep Research: Gemini vs ChatGPT 🔍\n\n🟦 Gemini: Deep Research → Edit plan → Start research\n⏱ ~5–10 min · 📄 Export to Google Docs\n🟩 ChatGPT: + → Deep research (or /Deepresearch)\n⏱ 5–30 min · 📄 Word or PDF\n\n💸 Free users: start with Gemini (usage limits apply). ChatGPT Free gets a small allowance.\n⚠️ Always open the sources!\n\nFollow @the.vaultora 🔥\n\n#ai #deepresearch #gemini #chatgpt #aitools #aivsai #studytips #research",
+  "telegram_caption": "🔍 Deep Research: Gemini vs ChatGPT\n\nGemini: Deep Research → Edit plan → Start research. ~5–10 min, export to Google Docs. Available without a paid plan (usage limits).\nChatGPT: + menu → Deep research or /Deepresearch. 5–30 min, download Word/PDF. Free = limited, resets every 30 days.\n\n🏆 Free user? Start with Gemini.\n⚠️ Both can get facts wrong, so open the sources.\n\n📌 Save it and share it!",
+  "tags": [
+    "Deep Research",
+    "Gemini",
+    "ChatGPT",
+    "AI research",
+    "AI vs AI",
+    "AI tools",
+    "Gemini Deep Research",
+    "ChatGPT deep research"
+  ],
+  "factcheck": "Checked 1 Dec 2026. Gemini Deep Research: choose Deep Research in the prompt box, review/'Edit plan', 'Start research'; usually 5–10 min; export via Share & export > Export to Docs (support.google.com/gemini/answer/15719111); no-plan users have access with limits, 'may be unavailable during high demand' (support.google.com/gemini/answer/16275805). ChatGPT deep research: + tools menu or /Deepresearch, allowance varies by plan and resets every 30 days from first use, reports cited, download Markdown/Word/PDF (help.openai.com/articles/10500283, updated ~Nov 2026); pricing page lists Free as 'Limited deep research'; 5–30 min (openai.com/index/introducing-deep-research). Exact free counts not published currently, so none stated. 'My pick' is opinion based on free access.",
+  "lines": [
+    {
+      "say": "Gemini and ChatGPT can both research a topic and write a cited report. Which one should you use?",
+      "caption": "Gemini and ChatGPT can both research a topic and write a cited report. Which should you use?",
+      "visual": {
+        "type": "title",
+        "text": "Deep *Research*",
+        "sub": "Gemini vs ChatGPT"
+      }
+    },
+    {
+      "say": "In Gemini, pick Deep Research in the chat box, edit the plan it shows you, then tap Start research.",
+      "caption": "Gemini: pick Deep Research in the chat box → edit the plan → Start research.",
+      "visual": {
+        "type": "prompt",
+        "label": "Gemini",
+        "text": "Deep Research › Edit plan › Start research"
+      }
+    },
+    {
+      "say": "In ChatGPT, pick Deep research from the plus menu, or type slash deep research.",
+      "caption": "ChatGPT: pick Deep research from the + menu, or type /Deepresearch.",
+      "visual": {
+        "type": "prompt",
+        "label": "ChatGPT",
+        "text": "+ › Deep research   or   /Deepresearch"
+      }
+    },
+    {
+      "say": "Gemini usually takes five to ten minutes, and exports straight to Google Docs.",
+      "caption": "Gemini usually takes 5–10 minutes and exports straight to Google Docs.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "ChatGPT",
+          "text": "5–30 min · Word, PDF"
+        },
+        "right": {
+          "label": "Gemini",
+          "text": "5–10 min · Docs"
+        }
+      }
+    },
+    {
+      "say": "ChatGPT can take five to thirty minutes, and downloads as Word or PDF. Both list their sources.",
+      "caption": "ChatGPT can take 5–30 minutes and downloads as Word or PDF. Both list their sources.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Cited sources",
+          "Word · PDF",
+          "Google Docs"
+        ]
+      }
+    },
+    {
+      "say": "On free plans, Gemini has usage limits. ChatGPT free gets a small allowance that resets every thirty days.",
+      "caption": "Free plans: Gemini has usage limits. ChatGPT Free gets a small allowance, reset every 30 days.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "ChatGPT Free",
+          "text": "Small allowance"
+        },
+        "right": {
+          "label": "Gemini Free",
+          "text": "Usage limits"
+        }
+      }
+    },
+    {
+      "say": "Free user? Start with Gemini. And either way, open the sources, because both can still get facts wrong.",
+      "caption": "Free user? Start with Gemini. Either way, open the sources: both can still get facts wrong.",
+      "visual": {
+        "type": "title",
+        "text": "Free? *Gemini*",
+        "sub": "always open the sources"
+      }
+    },
+    {
+      "say": "Follow Vaultora to see which AI wins next.",
+      "caption": "Follow Vaultora to see which AI wins next.",
+      "visual": {
+        "type": "cta",
+        "text": "Which AI wins? Every week"
+      }
+    }
+  ]
+}

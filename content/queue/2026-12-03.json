@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-03-gemini-tasks-free-india",
+  "format": "AI NEWS",
+  "title": "Gemini can now DO tasks for you, free in India 🇮🇳 #Shorts",
+  "description": "New (17 Nov 2026): Tasks in Gemini is rolling out free of charge in India, the US, Japan, Korea, Canada and Australia, running on Google's new Gemini 4 Hydrogen model.\n\nHow: open Gemini → flip the home-screen toggle from Chat to Task → describe what you need done. Gemini asks before sensitive steps like clicking Buy; routine steps can be set to \"Always allow\".\n\nLimits: tasks can fail; Google Pay checkout, texting and emailing Gemini are US-only for now.\n\nFollow Vaultora for AI news you can actually use.\n\n#AI #Gemini #GeminiTasks #AIAgents #GoogleAI #AINews #India #TechNews",
+  "ig_caption": "Gemini can now DO tasks for you, free in India 🇮🇳\n\n🆕 Tasks in Gemini (17 Nov 2026)\n👉 Open Gemini → flip the toggle from Chat to Task\n🗣 Describe the job, Gemini works through the steps\n🛑 It asks before sensitive steps like \"Buy\"\n\n⚠️ Tasks can fail. Checkout, texting & email are US-only for now.\n\nFollow @the.vaultora for AI news you can use 🔥\n\n#ai #gemini #aiagents #googleai #ainews #india #techtips #aitools",
+  "telegram_caption": "🇮🇳 Gemini can now DO tasks for you, free in India\n\n🆕 Tasks in Gemini, rolled out 17 Nov 2026 on the new Gemini 4 Hydrogen model\n\n1️⃣ Open Gemini\n2️⃣ Flip the home-screen toggle from Chat to Task\n3️⃣ Describe what you need done\n\n🛑 It asks before sensitive steps like Buy\n⚠️ Tasks can fail; checkout, texting and email are US-only for now\n\n📌 Save it and share it!",
+  "tags": [
+    "Gemini",
+    "Tasks in Gemini",
+    "AI agents",
+    "Google AI",
+    "AI news",
+    "Gemini India",
+    "AI tools",
+    "Gemini 4"
+  ],
+  "factcheck": "Checked 1 Dec 2026 on Google's blog 'Put Gemini to work for you' (17 Nov 2026) and Gemini release notes (2026.11.17): Tasks in Gemini 'rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India' on Gemini 4 Hydrogen (release notes call it 'Hydrogen 4'; we say 'Gemini four Hydrogen' per blog). How-to quote: 'Open Gemini, flip the home-screen toggle from Chat to Task'. Connects with 'more than 60 popular apps'. Asks before clicking Buy; routine steps can be set to 'Always allow'. Google Pay checkout, Text Gemini and email-to-Gemini are US-only; blog says tasks can fail. Free-tier usage limits not published, so not stated.",
+  "lines": [
+    {
+      "say": "Big Gemini update. Gemini can now do tasks for you, not just chat. And it's free in India.",
+      "caption": "Big Gemini update: it can now DO tasks for you, not just chat. And it's free in India.",
+      "visual": {
+        "type": "title",
+        "text": "Gemini *Tasks*",
+        "sub": "now free in India"
+      }
+    },
+    {
+      "say": "It rolled out on November seventeenth, on Google's new Gemini four Hydrogen model, and connects with more than sixty popular apps.",
+      "caption": "Rolled out 17 Nov on Google's new Gemini 4 Hydrogen model. Connects with 60+ popular apps.",
+      "visual": {
+        "type": "stat",
+        "value": "60+",
+        "label": "apps Gemini can work with"
+      }
+    },
+    {
+      "say": "To try it, open Gemini and flip the home screen toggle from Chat to Task.",
+      "caption": "To try it: open Gemini and flip the home-screen toggle from Chat to Task.",
+      "visual": {
+        "type": "prompt",
+        "label": "How to start",
+        "text": "Gemini home screen › toggle Chat → Task"
+      }
+    },
+    {
+      "say": "Then describe the job in plain English, and Gemini works through the steps for you.",
+      "caption": "Then describe the job in plain English. Gemini works through the steps for you.",
+      "visual": {
+        "type": "list",
+        "title": "How it works",
+        "items": [
+          "Describe the job",
+          "Gemini plans steps",
+          "You approve"
+        ]
+      }
+    },
+    {
+      "say": "It asks before anything sensitive, like clicking buy. Routine steps can be set to always allow.",
+      "caption": "It asks before sensitive steps like \"Buy\". Routine steps can be set to \"Always allow\".",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Sensitive step",
+          "text": "Asks you first"
+        },
+        "right": {
+          "label": "Routine step",
+          "text": "Always allow"
+        }
+      }
+    },
+    {
+      "say": "Honest limits. Tasks can fail, and the Google Pay checkout, texting and email features are only in America for now.",
+      "caption": "Limits: tasks can fail. Google Pay checkout, texting and email are US-only for now.",
+      "visual": {
+        "type": "list",
+        "title": "Limits",
+        "items": [
+          "Tasks can fail",
+          "Checkout: US only",
+          "Text, email: US only"
+        ]
+      }
+    },
+    {
+      "say": "So start with small jobs, and check the result before you approve anything.",
+      "caption": "Start with small jobs, and check the result before you approve anything.",
+      "visual": {
+        "type": "title",
+        "text": "Start *small*",
+        "sub": "check before you approve"
+      }
+    },
+    {
+      "say": "Follow Vaultora for AI news you can actually use.",
+      "caption": "Follow Vaultora for AI news you can actually use.",
+      "visual": {
+        "type": "cta",
+        "text": "AI news you can actually use"
+      }
+    }
+  ]
+}

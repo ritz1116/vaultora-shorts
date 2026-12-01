@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-09-images-gemini-vs-chatgpt",
+  "format": "AI vs AI",
+  "title": "Gemini vs ChatGPT for AI images: which one wins? 🎨 #Shorts",
+  "description": "Gemini or ChatGPT for AI images?\n\nGemini (Nano Banana 2 on the free plan): Tools → Create images → type a prompt or upload a photo. Strong at keeping the same face/character across images, precise photo edits and combining photos. 18+ to edit images. In India, images carry a visible watermark (only AI Ultra can turn it off).\n\nChatGPT (Images 2.5, all plans incl. Free): just ask it to make or edit an image. OpenAI says it follows edits more reliably across rounds; writes text in images, including Hindi.\n\nBoth add invisible watermarks/C2PA. Neither publishes its free limit.\nMy pick: Gemini for photo edits, ChatGPT for posters.\n\nFollow Vaultora to see which AI wins next.\n\n#AI #AIImages #Gemini #NanoBanana #ChatGPT #AIArt #AIvsAI #AITools",
+  "ig_caption": "Gemini vs ChatGPT for AI images 🎨\n\n🟦 Gemini (Nano Banana 2): Tools → Create images\n✅ Same face across images · precise photo edits\n⚠️ Visible watermark in India\n\n🟩 ChatGPT (Images 2.5, all plans): just ask\n✅ Edit after edit · posters with text, even Hindi\n\n🏆 Photo edits → Gemini · Posters → ChatGPT\nNeither publishes free limits.\n\nFollow @the.vaultora 🔥\n\n#ai #aiimages #gemini #nanobanana #chatgpt #aiart #aivsai #aitools",
+  "telegram_caption": "🎨 Gemini vs ChatGPT for AI images\n\nGemini (Nano Banana 2, free plan): Tools → Create images. Best for keeping the same face across images and precise photo edits. Visible watermark in India.\nChatGPT (Images 2.5, every plan incl. Free): just ask. Follows edit after edit; writes text in images, even Hindi.\n\n🏆 Photo edits → Gemini. Posters → ChatGPT.\n⚠️ Neither publishes its free daily limit.\n\n📌 Save it and share it!",
+  "tags": [
+    "AI images",
+    "Gemini",
+    "Nano Banana",
+    "ChatGPT images",
+    "AI vs AI",
+    "AI art",
+    "AI photo editing",
+    "AI tools"
+  ],
+  "factcheck": "Checked 1 Dec 2026. Gemini: Nano Banana 2 available free, 2.1 needs a Google AI plan (gemini.google/overview/image-generation — page naming partly inconsistent); tools menu 'Create images', prompt or upload a photo; 18+ to edit images (support.google.com/gemini/answer/14286560); strengths listed officially: character consistency, text in images, combining photos, precise edits. Watermarks: SynthID + C2PA on all images; visible watermark, only AI Ultra in India sees the setting to turn it off (support.google.com/gemini/answer/17405358?hl=en-IN). ChatGPT: Images 2.5 announced 8 Sep 2026, rolling out to all tiers incl. Free; follows edit instructions more reliably across multiple edits; C2PA + invisible watermarking (openai.com/index/introducing-chatgpt-images-2-5); Images 2.0 (21 Apr 2026) improved text rendering incl. Hindi examples. Free limits: neither publishes a number. Could not confirm ChatGPT's exact menu path, so script says 'just ask'. 'My pick' is opinion.",
+  "lines": [
+    {
+      "say": "Gemini or ChatGPT for AI images? They're good at different things.",
+      "caption": "Gemini or ChatGPT for AI images? They're good at different things.",
+      "visual": {
+        "type": "title",
+        "text": "Gemini *vs* ChatGPT",
+        "sub": "for AI images"
+      }
+    },
+    {
+      "say": "Gemini's free model is Nano Banana two. Open tools, choose Create images, then type, or upload a photo.",
+      "caption": "Gemini's free model: Nano Banana 2. Tools → Create images → type or upload a photo.",
+      "visual": {
+        "type": "prompt",
+        "label": "Gemini",
+        "text": "Tools › Create images › prompt or photo"
+      }
+    },
+    {
+      "say": "It's best at keeping the same face across images, and making precise edits to your photos.",
+      "caption": "Its strength: the same face or character across images, and precise edits to your photos.",
+      "visual": {
+        "type": "list",
+        "title": "Gemini wins at",
+        "items": [
+          "Same face, every time",
+          "Precise photo edits",
+          "Combining photos"
+        ]
+      }
+    },
+    {
+      "say": "ChatGPT now runs Images two point five, on every plan including free. Just ask it to make or edit an image.",
+      "caption": "ChatGPT runs Images 2.5 on every plan, including Free. Just ask it to make or edit an image.",
+      "visual": {
+        "type": "prompt",
+        "label": "ChatGPT",
+        "text": "Make a sale poster for my bakery, in Hindi"
+      }
+    },
+    {
+      "say": "OpenAI says it follows edit after edit more reliably, and it can write text in images, even Hindi.",
+      "caption": "OpenAI says it follows edit after edit more reliably, and writes text in images, even Hindi.",
+      "visual": {
+        "type": "list",
+        "title": "ChatGPT is great at",
+        "items": [
+          "Edit after edit",
+          "Posters with text",
+          "Hindi text"
+        ]
+      }
+    },
+    {
+      "say": "Both add invisible AI watermarks. In India, Gemini images also get a visible one, unless you pay for Ultra.",
+      "caption": "Both add invisible AI watermarks. In India, Gemini adds a visible one too, unless you have Ultra.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Gemini (India)",
+          "text": "Visible watermark"
+        },
+        "right": {
+          "label": "ChatGPT",
+          "text": "Invisible marks"
+        }
+      }
+    },
+    {
+      "say": "Neither publishes its free limit. My pick? Gemini for photo edits, and ChatGPT for posters.",
+      "caption": "Neither publishes its free limit. My pick: Gemini for photo edits, ChatGPT for posters.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Photo edits",
+          "text": "Gemini"
+        },
+        "right": {
+          "label": "Posters",
+          "text": "ChatGPT"
+        }
+      }
+    },
+    {
+      "say": "Follow Vaultora to see which AI wins next.",
+      "caption": "Follow Vaultora to see which AI wins next.",
+      "visual": {
+        "type": "cta",
+        "text": "Which AI wins? Every week"
+      }
+    }
+  ]
+}

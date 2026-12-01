@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-08-inkling-2-mini-offline",
+  "format": "AI NEWS",
+  "title": "New open AI model runs fully offline on a laptop ✈️ #Shorts",
+  "description": "New (20 Nov 2026): Thinking Machines released Inkling 2 Mini, an open-weights model that reads text and images, uses tools, has a thinking mode and a 1M-token context window. Their demos ran fully offline, in airplane mode, on a MacBook Pro.\n\nHow: install Ollama → in the terminal: ollama run inkling-2-mini\nBuilt for coding, agent workflows, visual reasoning and finance tasks.\n\nLimits: about a 20 GB download; at launch Thinking Machines says any Mac with at least 32 GB RAM. On smaller laptops, use lighter models like Gemma 3.\n\nFollow Vaultora for AI news you can actually use.\n\n#AI #LocalAI #OfflineAI #Ollama #OpenSourceAI #Inkling #AINews #Privacy",
+  "ig_caption": "New open AI model runs fully OFFLINE on a laptop ✈️\n\n🆕 Inkling 2 Mini (Thinking Machines, 20 Nov 2026)\n🖼 Text + images · tools · thinking mode · 1M context\n⌨️ ollama run inkling-2-mini\n🔒 Nothing leaves your machine\n\n⚠️ ~20 GB download, Mac with 32 GB+ RAM. Smaller laptop? Try gemma3.\n\nFollow @the.vaultora for AI news you can use 🔥\n\n#ai #localai #offlineai #ollama #opensourceai #ainews #privacy #techtips",
+  "telegram_caption": "✈️ New open AI model runs fully offline on a laptop\n\n🆕 Inkling 2 Mini from Thinking Machines (20 Nov 2026)\nText + images, tool use, thinking mode, 1M-token context.\n\n⌨️ With Ollama installed: ollama run inkling-2-mini\n🔒 Runs locally, nothing leaves your machine.\n\n⚠️ About a 20 GB download; Mac with at least 32 GB RAM at launch. Smaller laptop? Use lighter models like gemma3.\n\n📌 Save it and share it!",
+  "tags": [
+    "Inkling 2 Mini",
+    "Thinking Machines",
+    "local AI",
+    "offline AI",
+    "Ollama",
+    "open weights",
+    "AI news",
+    "AI privacy"
+  ],
+  "factcheck": "Checked 1 Dec 2026. Thinking Machines announcement thinkingmachines.ai/news/inkling-2-mini (20 Nov 2026): open weights; text + image input, tool use, thinking mode, 1M-token context; built for coding, agentic workflows, visual-reasoning design work and finance; demos fully offline in airplane mode on a MacBook Pro; 'any Mac with at least 32GB RAM' via Ollama at launch. Ollama library page ollama.com/library/inkling-2-mini: tag inkling-2-mini, ~19–20 GB download. Not stated (conflicting/unconfirmed): active-parameter count (3.4B vs 5.4B), licence name, Indian-language quality; Windows/PC requirements not given officially, so script only mentions Mac. Gemma 3 fallback is in Ollama library (used in our 1 Dec episode).",
+  "lines": [
+    {
+      "say": "A new AI model just dropped that runs fully offline on a laptop. Even in airplane mode.",
+      "caption": "A new AI model just dropped that runs fully offline on a laptop. Even in airplane mode.",
+      "visual": {
+        "type": "title",
+        "text": "Inkling 2 *Mini*",
+        "sub": "new · open weights · offline"
+      }
+    },
+    {
+      "say": "It's Inkling two Mini from Thinking Machines, released on November twentieth, with open weights anyone can download.",
+      "caption": "It's Inkling 2 Mini from Thinking Machines, released 20 Nov, with open weights anyone can download.",
+      "visual": {
+        "type": "list",
+        "title": "Inkling 2 Mini",
+        "items": [
+          "Open weights",
+          "Text + images",
+          "Thinking mode"
+        ]
+      }
+    },
+    {
+      "say": "It reads text and images, can use tools, and has a one million token context window.",
+      "caption": "It reads text and images, can use tools, and has a 1M-token context window.",
+      "visual": {
+        "type": "stat",
+        "value": "1M",
+        "label": "token context window"
+      }
+    },
+    {
+      "say": "If you have Ollama, open the terminal and type, ollama run inkling two mini.",
+      "caption": "With Ollama installed, open the terminal and type: ollama run inkling-2-mini",
+      "visual": {
+        "type": "prompt",
+        "label": "Type in your terminal",
+        "text": "ollama run inkling-2-mini"
+      }
+    },
+    {
+      "say": "It's built for coding, agent workflows, images and finance tasks, and nothing leaves your machine.",
+      "caption": "Built for coding, agent workflows, images and finance tasks. Nothing leaves your machine.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Coding",
+          "Agents",
+          "Images",
+          "Finance"
+        ]
+      }
+    },
+    {
+      "say": "Now the honest limit. It's about a twenty gigabyte download, and at launch it needs a Mac with at least thirty two GB of RAM.",
+      "caption": "The honest limit: about a 20 GB download, and at launch it needs a Mac with 32 GB+ RAM.",
+      "visual": {
+        "type": "stat",
+        "value": "32 GB",
+        "label": "RAM needed on a Mac"
+      }
+    },
+    {
+      "say": "On a smaller laptop, stick with lighter models like gemma three.",
+      "caption": "Smaller laptop? Stick with lighter models like gemma3.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "8–16 GB laptop",
+          "text": "Lighter models"
+        },
+        "right": {
+          "label": "32 GB+ Mac",
+          "text": "Inkling 2 Mini"
+        }
+      }
+    },
+    {
+      "say": "Follow Vaultora for AI news you can actually use.",
+      "caption": "Follow Vaultora for AI news you can actually use.",
+      "visual": {
+        "type": "cta",
+        "text": "AI news you can actually use"
+      }
+    }
+  ]
+}

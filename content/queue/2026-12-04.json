@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-04-pdf-to-podcast-gemini-notebook",
+  "format": "AI SECRET",
+  "title": "Turn any PDF into a podcast, even in Hindi 🎧 #Shorts",
+  "description": "Google's Gemini Notebook (formerly NotebookLM) can turn your PDFs, links and YouTube videos into a podcast-style Audio Overview in 80+ languages, including Hindi.\n\nHow: notebook.google.com → Create new notebook → Upload a source → Studio panel → Audio Overview → pick format, length and language.\nFormats: Deep Dive, The Brief, The Critique, The Debate. Use the prompt box to steer it.\n\nLimits: usage refreshes every 5 hours with a weekly cap (paid plans get more); \"Longer\" length is English only.\n\nFollow Vaultora for AI secrets nobody tells you.\n\n#AI #GeminiNotebook #NotebookLM #AIPodcast #StudyTips #GoogleAI #AITools #AISecrets",
+  "ig_caption": "Turn any PDF into a podcast, even in Hindi 🎧\n\n🛠 Gemini Notebook (formerly NotebookLM)\n1️⃣ notebook.google.com → New notebook → upload PDF/link/YouTube\n2️⃣ Studio → Audio Overview → pick language\n🎙 Deep Dive · The Brief · Critique · Debate\n✍️ Steer it: \"Explain for a beginner, focus on exam topics\"\n\n⚠️ Usage resets every 5 hours, weekly cap.\nSave this & follow @the.vaultora 🔥\n\n#ai #notebooklm #gemininotebook #aipodcast #studytips #googleai #aitools #aisecrets",
+  "telegram_caption": "🎧 Turn any PDF into a podcast, even in Hindi\n\nTool: Gemini Notebook (formerly NotebookLM)\n1️⃣ notebook.google.com → Create new notebook → Upload a source\n2️⃣ Studio panel → Audio Overview\n3️⃣ Pick format (Deep Dive, The Brief, Critique, Debate), length and language (80+ incl. Hindi)\n✍️ Use the prompt box to steer it\n\n⚠️ Usage refreshes every 5 hours with a weekly cap; Longer length is English only.\n\n📌 Save it and share it!",
+  "tags": [
+    "Gemini Notebook",
+    "NotebookLM",
+    "Audio Overview",
+    "AI podcast",
+    "study with AI",
+    "Google AI",
+    "AI tools",
+    "AI secrets"
+  ],
+  "factcheck": "Checked 1 Dec 2026. Rename: Google blog 16 Jul 2026 'NotebookLM is now Gemini Notebook', app at notebook.google.com. Sources & steps: support.google.com/gemininotebook (Create new notebook > Upload a source; PDFs, URLs, YouTube with captions supported). Audio Overview: Studio panel > Audio Overview; formats Deep Dive, The Brief (under 2 min), The Critique, The Debate; length Shorter/Default/Longer, Longer English-only; optional prompt to focus topics/expertise; 80+ languages, Hindi listed (support.google.com/gemininotebook/answer/16212820). Limits: compute-based, refresh every 5 hours plus weekly cap since 2 Sep 2026; Plus 2x, Pro 4x (Google blog 28 Aug 2026). Not confirmed: an explicit 'free' statement for Audio Overview, so the script never says 'free'.",
+  "lines": [
+    {
+      "say": "You can turn any boring PDF into a podcast with two hosts. Even in Hindi.",
+      "caption": "You can turn any boring PDF into a two-host podcast. Even in Hindi.",
+      "visual": {
+        "type": "title",
+        "text": "PDF to *podcast*",
+        "sub": "in 80+ languages"
+      }
+    },
+    {
+      "say": "The tool is Google's Gemini Notebook. It used to be called NotebookLM.",
+      "caption": "The tool: Google's Gemini Notebook (formerly NotebookLM).",
+      "visual": {
+        "type": "list",
+        "title": "Gemini Notebook",
+        "items": [
+          "Formerly NotebookLM",
+          "notebook.google.com",
+          "PDFs, links, YouTube"
+        ]
+      }
+    },
+    {
+      "say": "Create a new notebook, and upload your PDF, a web link, or a YouTube video.",
+      "caption": "Create a new notebook and upload your PDF, a web link or a YouTube video.",
+      "visual": {
+        "type": "prompt",
+        "label": "Step 1",
+        "text": "Create new notebook › Upload a source"
+      }
+    },
+    {
+      "say": "Then in the Studio panel, tap Audio Overview, and pick the format, length and language.",
+      "caption": "Then: Studio panel → Audio Overview → pick format, length and language.",
+      "visual": {
+        "type": "prompt",
+        "label": "Step 2",
+        "text": "Studio › Audio Overview › pick language"
+      }
+    },
+    {
+      "say": "Deep Dive is a two host chat. The Brief is under two minutes. There's also Critique and Debate.",
+      "caption": "Deep Dive = two-host chat. The Brief = under 2 minutes. Plus Critique and Debate.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Deep Dive",
+          "The Brief",
+          "Critique",
+          "Debate"
+        ]
+      }
+    },
+    {
+      "say": "Use the prompt box to steer it. For example, explain this for a beginner, and focus on the exam topics.",
+      "caption": "Steer it with the prompt box: \"Explain for a beginner. Focus on the exam topics.\"",
+      "visual": {
+        "type": "prompt",
+        "label": "Steer it",
+        "text": "Explain for a beginner. Focus on exam topics."
+      }
+    },
+    {
+      "say": "The limits. Usage refreshes every five hours, with a weekly cap, and the longer length works in English only.",
+      "caption": "Limits: usage refreshes every 5 hours with a weekly cap. \"Longer\" length is English only.",
+      "visual": {
+        "type": "list",
+        "title": "Limits",
+        "items": [
+          "Resets every 5 hours",
+          "Weekly cap",
+          "Longer: English only"
+        ]
+      }
+    },
+    {
+      "say": "Follow Vaultora for the AI secrets nobody tells you.",
+      "caption": "Follow Vaultora for the AI secrets nobody tells you.",
+      "visual": {
+        "type": "cta",
+        "text": "AI secrets nobody tells you"
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-06-few-shot-prompting",
+  "format": "AI HACK",
+  "title": "The prompt trick Google's own guide recommends 🎯 #Shorts",
+  "description": "Few-shot prompting: instead of describing the style you want, paste 3 examples and ask for one more.\n\nGoogle's Gemini prompting guide: \"We recommend to always include few-shot examples in your prompts.\"\nAnthropic's Claude guide suggests 3–5 examples wrapped in <example> tags.\n\nTry: \"Here are 3 of my captions: … Write one more in this exact style for: …\"\nTip: make the examples different from each other, or AI copies them too closely.\n\nWorks in ChatGPT, Gemini and Claude.\n\nFollow Vaultora for prompts the pros actually use.\n\n#AI #PromptEngineering #ChatGPT #Gemini #Claude #AIPrompts #AIHacks #FewShot",
+  "ig_caption": "The prompt trick Google's own guide recommends 🎯\n\n❌ Don't describe your style\n✅ SHOW it: paste 3 examples, then ask for one more\n\n\"Here are 3 of my captions… write one more in this exact style\"\n🧠 Pro move: wrap each in <example> tags (Anthropic's tip)\n⚠️ Make examples different, or AI copies them too closely\n\nSave this & follow @the.vaultora 🔥\n\n#ai #promptengineering #chatgpt #gemini #claude #aiprompts #aihacks #contentcreator",
+  "telegram_caption": "🎯 The few-shot prompt trick\n\nDon't describe the style you want. Show it:\n1️⃣ Paste 3 examples of what you like\n2️⃣ Say: \"Write one more in this exact style for: …\"\n3️⃣ Pro move: wrap each example in <example> tags\n\n📚 Google's Gemini guide: \"always include few-shot examples\". Anthropic suggests 3–5.\n⚠️ Vary your examples, or AI copies them too closely.\n\n📌 Save it and share it!",
+  "tags": [
+    "prompt engineering",
+    "few-shot prompting",
+    "ChatGPT prompts",
+    "Gemini",
+    "Claude",
+    "AI hacks",
+    "AI prompts",
+    "writing with AI"
+  ],
+  "factcheck": "Checked 1 Dec 2026. Google Gemini API 'Prompt design strategies' (ai.google.dev/gemini-api/docs/prompting-strategies, updated 13 Oct 2026): 'We recommend to always include few-shot examples in your prompts. Prompts without few-shot examples are likely to be less effective.' Anthropic Claude prompting best practices / multishot page (platform.claude.com docs): examples are 'one of the most reliable ways to steer Claude's output format, tone, and structure', recommends 3–5 examples in <example> tags and making examples diverse so Claude doesn't pick up unintended patterns. Chat example is illustrative, not a real output. Technique works in any chat assistant (general practice).",
+  "lines": [
+    {
+      "say": "Want AI to write exactly in your style? Stop describing it. Show it.",
+      "caption": "Want AI to write exactly in your style? Stop describing it. Show it.",
+      "visual": {
+        "type": "title",
+        "text": "Show, *don't tell*",
+        "sub": "the few-shot trick"
+      }
+    },
+    {
+      "say": "It's called few shot prompting. Google's own prompting guide recommends always including examples.",
+      "caption": "It's called few-shot prompting. Google's own guide: \"always include few-shot examples\".",
+      "visual": {
+        "type": "title",
+        "text": "*Few-shot* prompting",
+        "sub": "Google's guide recommends it"
+      }
+    },
+    {
+      "say": "Paste three examples of what you like, then ask for one more in the same style.",
+      "caption": "Paste 3 examples of what you like, then ask for one more in the same style.",
+      "visual": {
+        "type": "prompt",
+        "label": "Template",
+        "text": "Here are 3 examples: … Write one more like these:"
+      }
+    },
+    {
+      "say": "For example, paste three of your best Instagram captions, and say, write one more in this exact style, for my new post.",
+      "caption": "E.g. paste 3 of your best Instagram captions: \"Write one more in this exact style for my new post.\"",
+      "visual": {
+        "type": "chat",
+        "you": "Here are 3 of my captions… write 1 more like these",
+        "ai": "Same tone, length and emojis. Here you go…"
+      }
+    },
+    {
+      "say": "Anthropic's guide suggests three to five examples, each wrapped in example tags.",
+      "caption": "Anthropic's Claude guide: 3–5 examples, each wrapped in <example> tags.",
+      "visual": {
+        "type": "prompt",
+        "label": "Pro move",
+        "text": "<example> … </example>"
+      }
+    },
+    {
+      "say": "It works for emails, product descriptions, captions, even data tables.",
+      "caption": "Works for emails, product descriptions, captions, even data tables.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Emails",
+          "Product copy",
+          "Captions",
+          "Tables"
+        ]
+      }
+    },
+    {
+      "say": "One honest catch. AI copies examples very closely, so make yours different from each other.",
+      "caption": "The catch: AI copies examples very closely, so make yours different from each other.",
+      "visual": {
+        "type": "title",
+        "text": "Vary your *examples*",
+        "sub": "or it copies them too closely"
+      }
+    },
+    {
+      "say": "Follow Vaultora for prompts the pros actually use.",
+      "caption": "Follow Vaultora for prompts the pros actually use.",
+      "visual": {
+        "type": "cta",
+        "text": "Prompts the pros actually use"
+      }
+    }
+  ]
+}
