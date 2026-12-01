@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-02-ai-hallucination",
+  "format": "AI BASICS",
+  "title": "Why ChatGPT gives confident WRONG answers 🤯 #Shorts",
+  "description": "AI hallucination explained simply. Chatbots like ChatGPT, Gemini and Claude predict the next most likely word. They don't look facts up in a database, so they can sometimes make up an answer that sounds right but is wrong.\n\n3 simple tips:\n1. Ask for sources, and open them\n2. Tell it: \"If you're not sure, say I don't know\"\n3. Always double-check health, money and legal info\n\nFollow Vaultora for simple AI tips every day.\n\n#AI #ChatGPT #AIHallucination #AIBasics #Gemini #Claude #AITips",
+  "ig_caption": "Why does ChatGPT give confident WRONG answers? 🤯\n\nIt's called AI hallucination. AI predicts the next likely word, so sometimes it makes things up.\n\n✅ Ask for sources (and open them)\n✅ Say: \"If you're not sure, say I don't know\"\n✅ Double-check health, money & legal info\n\nSave this and share it with a friend who trusts AI blindly 😅\n\n#ai #chatgpt #aibasics #aitips #aihallucination #gemini #claude #techtips",
+  "telegram_caption": "🤯 Why does ChatGPT give confident WRONG answers?\n\nIt's called AI hallucination: AI predicts the next likely word, so sometimes it makes things up.\n\n3 tips:\n1️⃣ Ask for sources, and open them\n2️⃣ Say: \"If you're not sure, say I don't know\"\n3️⃣ Double-check health, money & legal info\n\n📌 Save karo, share karo!",
+  "tags": ["AI", "ChatGPT", "AI hallucination", "AI basics", "AI tips", "Gemini", "Claude"],
+  "factcheck": "Hallucination = LLMs producing fluent but false content; standard term. LLMs generate text by predicting likely next tokens rather than retrieving from a fact database (simplified but accurate for a basic audience). Invented citations/book titles are a well-documented hallucination type. Tips are general good practice; no product-specific claims.",
+  "lines": [
+    {
+      "say": "Has ChatGPT ever given you a confident, but wrong answer? यही है AI hallucination।",
+      "caption": "Has ChatGPT ever given you a confident but wrong answer? Yahi hai AI hallucination.",
+      "visual": { "type": "title", "text": "AI *Hallucination*", "sub": "confident... but wrong" }
+    },
+    {
+      "say": "AI doesn't look up facts like a database. It predicts the next most likely word.",
+      "caption": "AI doesn't look up facts like a database. It predicts the next most likely word.",
+      "visual": { "type": "title", "text": "Predicts the *next word*", "sub": "not a fact database" }
+    },
+    {
+      "say": "So when it doesn't know something, it can still write an answer that sounds right, पर होता गलत है।",
+      "caption": "So even when it doesn't know, it writes an answer that sounds right, par hota galat hai.",
+      "visual": { "type": "chat", "you": "Suggest 3 books on this topic", "ai": "Sure! 1. \"The AI Mindset\" (2019)..." }
+    },
+    {
+      "say": "Fake book names, wrong dates, made up links. ये बहुत common है।",
+      "caption": "Fake book names, wrong dates, made-up links. Ye bahut common hai.",
+      "visual": { "type": "list", "title": "Common mistakes", "items": ["Fake book names", "Wrong dates", "Made-up links"] }
+    },
+    {
+      "say": "Tip one. Ask for sources, and actually open the links.",
+      "caption": "Tip 1: Ask for sources, and actually open the links.",
+      "visual": { "type": "prompt", "label": "Tip 1 · Type this", "text": "Give me a source for every fact." }
+    },
+    {
+      "say": "Tip two. Tell it, if you are not sure, just say I don't know.",
+      "caption": "Tip 2: Tell it, \"If you're not sure, just say I don't know.\"",
+      "visual": { "type": "prompt", "label": "Tip 2 · Type this", "text": "If you're not sure, say \"I don't know\"." }
+    },
+    {
+      "say": "Tip three. Health, money, या law की बात हो, तो हमेशा double check करो।",
+      "caption": "Tip 3: Health, money ya law ki baat ho, toh hamesha double-check karo.",
+      "visual": { "type": "chips", "items": ["Health", "Money", "Law"] }
+    },
+    {
+      "say": "Follow Vaultora for simple AI tips, रोज़।",
+      "caption": "Follow Vaultora for simple AI tips, roz.",
+      "visual": { "type": "cta", "text": "Simple AI tips, every day" }
+    }
+  ]
+}

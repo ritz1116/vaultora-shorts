@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-02-ask-me-questions",
+  "format": "AI TRICK",
+  "title": "Is 1 line se AI ke answers better ho jayenge 🤯 #Shorts",
+  "description": "Prompt ke end mein bas ye line jodo: \"Before answering, ask me 5 questions.\" AI pehle aapse goal, audience aur budget poochega, phir aapke hisaab se answer dega. ChatGPT, Gemini aur Claude teeno mein kaam karta hai.\n\nRoz naye AI tricks, tools aur news ke liye Vaultora ko follow karo.\n\n#AI #ChatGPT #Gemini #Claude #AITricks #PromptEngineering #Hinglish",
+  "ig_caption": "Is 1 line se AI ke answers better ho jayenge 🤯\n\nPrompt ke end mein likho: \"Before answering, ask me 5 questions.\"\nAI pehle sawaal poochega, phir answer ekdum aapke liye banega.\n\nChatGPT, Gemini, Claude teeno mein kaam karta hai. Save karo aur try karo! 💾\n\n#ai #chatgpt #gemini #claude #aitricks #promptengineering #aitools #techhindi",
+  "tags": [
+    "AI",
+    "ChatGPT",
+    "Gemini",
+    "Claude",
+    "AI tricks",
+    "prompt engineering",
+    "Hinglish AI"
+  ],
+  "factcheck": "No product-specific claims. Asking a chat assistant to ask clarifying questions first is a general prompting technique that works in any chat LLM.",
+  "lines": [
+    {
+      "say": "AI से बेकार answers मिल रहे हैं? गलती AI की नहीं, आपके prompt की है।",
+      "caption": "AI se bekaar answers mil rahe hain? Galti AI ki nahi, aapke prompt ki hai.",
+      "visual": {
+        "type": "title",
+        "text": "Bekaar *AI answers*?",
+        "sub": "Galti prompt ki hai"
+      }
+    },
+    {
+      "say": "बस अपने prompt के end में ये एक line जोड़ दो।",
+      "caption": "Bas apne prompt ke end mein ye ek line jod do.",
+      "visual": {
+        "type": "title",
+        "text": "Sirf *1 line*",
+        "sub": "prompt ke end mein"
+      }
+    },
+    {
+      "say": "Before answering, ask me five questions.",
+      "caption": "\"Before answering, ask me 5 questions.\"",
+      "visual": {
+        "type": "prompt",
+        "text": "Before answering, ask me 5 questions."
+      }
+    },
+    {
+      "say": "अब AI पहले आपसे सवाल पूछेगा। आपका goal क्या है, audience कौन है, budget कितना है।",
+      "caption": "Ab AI pehle aapse sawaal poochega. Goal, audience, budget.",
+      "visual": {
+        "type": "list",
+        "title": "AI poochega",
+        "items": [
+          "Aapka goal?",
+          "Audience kaun?",
+          "Budget kitna?"
+        ]
+      }
+    },
+    {
+      "say": "जैसे, मेरे लिए diet plan बनाओ। ये prompt बहुत generic है।",
+      "caption": "Jaise: \"Mere liye diet plan banao.\" Ye bahut generic hai.",
+      "visual": {
+        "type": "chat",
+        "you": "Mere liye diet plan banao",
+        "ai": "Yeh raha ek general diet plan..."
+      }
+    },
+    {
+      "say": "पर questions के बाद AI को पता है कि आप vegetarian हो, gym जाते हो, और office नौ बजे है।",
+      "caption": "Questions ke baad AI jaanta hai: aap vegetarian ho, gym jaate ho, office 9 baje hai.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Pehle",
+          "text": "Generic plan"
+        },
+        "right": {
+          "label": "Ab",
+          "text": "Veg + gym + 9 baje office"
+        }
+      }
+    },
+    {
+      "say": "तो answer पूरी तरह आपके लिए बनेगा।",
+      "caption": "Toh answer poori tarah aapke liye banega.",
+      "visual": {
+        "type": "title",
+        "text": "*Personal* answer",
+        "sub": "sirf aapke liye"
+      }
+    },
+    {
+      "say": "ये trick ChatGPT, Gemini और Claude, तीनों में काम करती है।",
+      "caption": "Ye trick ChatGPT, Gemini aur Claude, teeno mein kaam karti hai.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "ChatGPT",
+          "Gemini",
+          "Claude"
+        ]
+      }
+    },
+    {
+      "say": "Save कर लो, और ऐसे ही AI tricks के लिए Vaultora को follow करो।",
+      "caption": "Save kar lo, aur aise hi AI tricks ke liye Vaultora ko follow karo.",
+      "visual": {
+        "type": "cta",
+        "text": "Follow for daily AI tricks"
+      }
+    }
+  ],
+  "telegram_caption": "🤯 Is 1 line se AI ke answers better ho jayenge\n\nPrompt ke end mein likho:\n\"Before answering, ask me 5 questions.\"\n\nAI pehle aapka goal, audience aur budget poochega, phir answer ekdum aapke hisaab se dega. ChatGPT, Gemini, Claude sab mein kaam karta hai.\n\n📌 Save karo, dosto ko forward karo!"
+}
