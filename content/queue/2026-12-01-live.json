@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-02-ollama-offline-ai",
+  "id": "2026-12-01-ollama-offline-ai",
   "format": "AI SECRET",
   "title": "Run AI on your laptop — OFFLINE & free 🤫 #Shorts",
   "description": "You can run ChatGPT-style AI on your own computer with Ollama: free, open source, works offline once a model is downloaded, and your prompts never leave your device.\n\nHow: install Ollama (Windows, Mac, Linux) → open terminal → ollama run gemma3\nTry other open models too: Llama, Qwen, DeepSeek.\nSmall models run on a normal laptop; bigger ones need more RAM.\n\nFollow Vaultora for AI secrets nobody tells you.\n\n#AI #Ollama #LocalAI #OfflineAI #Privacy #Llama #Gemma #AITools #TechTips",
