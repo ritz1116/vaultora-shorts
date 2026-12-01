@@ -1,4 +1,4 @@
-"""Make the Hinglish voice-over for one episode with Kokoro (open-source, Apache-2.0).
+"""Make the English voice-over for one episode with Kokoro (open-source, Apache-2.0).
 
 Usage: python scripts/tts.py <episode.json> <out_dir>
 Writes <out_dir>/voice.wav and <out_dir>/timing.json (start/end seconds per line).
@@ -13,8 +13,9 @@ import soundfile as sf
 from kokoro_onnx import Kokoro
 
 MODELS = os.environ.get("KOKORO_DIR", "models")
-VOICE = os.environ.get("VOICE", "hf_alpha")
-SPEED = float(os.environ.get("VOICE_SPEED", "1.08"))
+VOICE = os.environ.get("VOICE", "af_heart")
+LANG = os.environ.get("VOICE_LANG", "en-us")
+SPEED = float(os.environ.get("VOICE_SPEED", "1.12"))
 GAP = 0.22  # seconds of silence between lines
 LEAD = 0.15  # silence before the first line
 
@@ -28,8 +29,8 @@ chunks, timing, t = [], [], 0.0
 sr = 24000
 chunks.append(np.zeros(int(LEAD * sr), dtype=np.float32)); t += LEAD
 for i, line in enumerate(ep["lines"]):
-    ph = k.tokenizer.phonemize(line["say"], "hi")
-    ph = re.sub(r"\((en|hi)\)", "", ph)  # drop espeak language-switch markers
+    ph = k.tokenizer.phonemize(line["say"], LANG)
+    ph = re.sub(r"\([a-z-]+\)", "", ph)  # drop espeak language-switch markers
     audio, sr = k.create(ph, voice=VOICE, speed=SPEED, is_phonemes=True)
     dur = len(audio) / sr
     timing.append({"start": round(t, 3), "end": round(t + dur, 3)})

@@ -216,7 +216,7 @@ const Cta: React.FC<{ text: string; handle: string }> = ({ text, handle }) => {
         background: `linear-gradient(90deg, ${C.cyan}, ${C.violet})`, color: C.bg, fontWeight: 800, fontSize: 64 }}>
         Follow {handle}
       </div>
-      <div style={{ color: C.dim, fontSize: 44, fontWeight: 600, marginTop: 40 }}>💾 Save karo · 📤 Share karo</div>
+      <div style={{ color: C.dim, fontSize: 44, fontWeight: 600, marginTop: 40 }}>💾 Save it · 📤 Share it</div>
     </div>
   );
 };

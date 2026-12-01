@@ -4,49 +4,106 @@
   "title": "Run AI on your laptop — OFFLINE & free 🤫 #Shorts",
   "description": "You can run ChatGPT-style AI on your own computer with Ollama: free, open source, works offline once a model is downloaded, and your prompts never leave your device.\n\nHow: install Ollama (Windows, Mac, Linux) → open terminal → ollama run gemma3\nTry other open models too: Llama, Qwen, DeepSeek.\nSmall models run on a normal laptop; bigger ones need more RAM.\n\nFollow Vaultora for AI secrets nobody tells you.\n\n#AI #Ollama #LocalAI #OfflineAI #Privacy #Llama #Gemma #AITools #TechTips",
   "ig_caption": "Run AI on your laptop — OFFLINE & free 🤫\n\n🛠 Ollama (free, open source)\n💻 Windows · Mac · Linux\n⌨️ Type: ollama run gemma3\n📴 Works without internet after the first download\n🔒 Your prompts never leave your laptop\n\nPerfect for office docs & private notes.\nSave this & follow @the.vaultora for AI secrets 🔥\n\n#ai #ollama #localai #offlineai #aitools #privacy #techtips #llama #gemma",
-  "telegram_caption": "🤫 Run AI on your laptop — OFFLINE & free\n\n1️⃣ Install Ollama (free, open source): ollama.com\n2️⃣ Terminal mein: ollama run gemma3\n3️⃣ First download ke baad internet off — still works!\n\n🔒 Prompts never leave your device. Office docs, private notes ke liye perfect.\nOther models: Llama, Qwen, DeepSeek.\n\n📌 Save karo, share karo!",
-  "tags": ["Ollama", "local AI", "offline AI", "AI privacy", "Gemma", "Llama", "AI tools", "AI secrets"],
+  "telegram_caption": "🤫 Run AI on your laptop: OFFLINE & free\n\n1️⃣ Install Ollama (free, open source): ollama.com\n2️⃣ In the terminal: ollama run gemma3\n3️⃣ After the first download, turn off the internet. It still works!\n\n🔒 Your prompts never leave your device. Perfect for office docs and private notes.\nMore models: Llama, Qwen, DeepSeek.\n\n📌 Save it and share it!",
+  "tags": [
+    "Ollama",
+    "local AI",
+    "offline AI",
+    "AI privacy",
+    "Gemma",
+    "Llama",
+    "AI tools",
+    "AI secrets"
+  ],
   "factcheck": "Checked 1 Dec 2026: Ollama local runtime is free and open source (MIT), for Windows, macOS, Linux (ollama.com, techspot, gizmodo). Internet only needed to download models; then runs offline without sending prompts to the cloud (techspot). Supports Llama, Qwen, Gemma, DeepSeek, Mistral (techspot, toolfreebie). `ollama run gemma3` / gemma3:4b is a valid model tag (aiweekly guide). 8 GB RAM for small (≈3–4B) models is a common, conservative guideline; we say 'small models' only. Optional paid Ollama cloud plan exists, so we say the local app is free.",
   "lines": [
     {
-      "say": "You can run ChatGPT style AI on your own laptop. No internet, no subscription, और data कहीं नहीं जाता।",
-      "caption": "You can run ChatGPT-style AI on your own laptop. No internet, no subscription, aur data kahin nahi jaata.",
-      "visual": { "type": "title", "text": "AI on your *laptop*", "sub": "offline · free · private" }
+      "say": "You can run ChatGPT style AI on your own laptop. No internet, no subscription, and your data never leaves your computer.",
+      "caption": "You can run ChatGPT-style AI on your own laptop. No internet, no subscription, and your data never leaves your computer.",
+      "visual": {
+        "type": "title",
+        "text": "AI on your *laptop*",
+        "sub": "offline · free · private"
+      }
     },
     {
       "say": "The tool is called Ollama. It's free, open source, and works on Windows, Mac and Linux.",
-      "caption": "The tool is called Ollama. Free, open source, Windows, Mac and Linux.",
-      "visual": { "type": "list", "title": "Ollama", "items": ["Free & open source", "Windows · Mac · Linux", "No account needed"] }
+      "caption": "The tool is called Ollama. Free, open source, on Windows, Mac and Linux.",
+      "visual": {
+        "type": "list",
+        "title": "Ollama",
+        "items": [
+          "Free & open source",
+          "Windows · Mac · Linux",
+          "No account needed"
+        ]
+      }
     },
     {
-      "say": "Install it, open the terminal, and type ollama run gemma three. Model एक ही बार download होगा।",
-      "caption": "Install it, open the terminal, type: ollama run gemma3. Model ek hi baar download hoga.",
-      "visual": { "type": "prompt", "label": "Terminal mein type karo", "text": "ollama run gemma3" }
+      "say": "Install it, open the terminal, and type ollama run gemma three. The model downloads just once.",
+      "caption": "Install it, open the terminal, type: ollama run gemma3. The model downloads just once.",
+      "visual": {
+        "type": "prompt",
+        "label": "Type this in your terminal",
+        "text": "ollama run gemma3"
+      }
     },
     {
       "say": "After that, switch off your wifi. It still answers, because everything runs on your laptop.",
-      "caption": "After that, switch off your wifi. It still answers, everything runs on your laptop.",
-      "visual": { "type": "compare", "left": { "label": "Cloud AI", "text": "Prompts go to servers" }, "right": { "label": "Ollama", "text": "Stays on your laptop" } }
+      "caption": "After that, switch off your wifi. It still answers, because everything runs on your laptop.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Cloud AI",
+          "text": "Prompts go to servers"
+        },
+        "right": {
+          "label": "Ollama",
+          "text": "Stays on your laptop"
+        }
+      }
     },
     {
-      "say": "So office documents, client data, personal notes, सब private रहकर summarize हो सकते हैं।",
-      "caption": "Office documents, client data, personal notes, sab private rehkar summarize ho sakte hain.",
-      "visual": { "type": "list", "title": "Use it for", "items": ["Office documents", "Client data", "Personal notes"] }
+      "say": "So you can summarize office documents, client data or personal notes, without sending them to anyone.",
+      "caption": "Summarize office documents, client data or personal notes, without sending them to anyone.",
+      "visual": {
+        "type": "list",
+        "title": "Use it for",
+        "items": [
+          "Office documents",
+          "Client data",
+          "Personal notes"
+        ]
+      }
     },
     {
-      "say": "Small models run fine on a normal laptop. बड़े models के लिए ज़्यादा RAM चाहिए।",
-      "caption": "Small models run fine on a normal laptop. Bade models ke liye zyada RAM chahiye.",
-      "visual": { "type": "stat", "value": "8 GB", "label": "RAM is enough for small models" }
+      "say": "Small models run fine on a normal laptop. Bigger models need more RAM.",
+      "caption": "Small models run fine on a normal laptop. Bigger models need more RAM.",
+      "visual": {
+        "type": "stat",
+        "value": "8 GB",
+        "label": "RAM is enough for small models"
+      }
     },
     {
-      "say": "And you can try other open models too, like Llama, Qwen and DeepSeek, बिल्कुल free।",
-      "caption": "Try other open models too: Llama, Qwen, DeepSeek, bilkul free.",
-      "visual": { "type": "chips", "items": ["Llama", "Qwen", "DeepSeek"] }
+      "say": "And you can try other open models too, like Llama, Qwen and DeepSeek, all for free.",
+      "caption": "Try other open models too: Llama, Qwen and DeepSeek, all for free.",
+      "visual": {
+        "type": "chips",
+        "items": [
+          "Llama",
+          "Qwen",
+          "DeepSeek"
+        ]
+      }
     },
     {
-      "say": "Follow Vaultora for AI secrets that nobody tells you, रोज़।",
-      "caption": "Follow Vaultora for AI secrets nobody tells you, roz.",
-      "visual": { "type": "cta", "text": "AI secrets nobody tells you" }
+      "say": "Follow Vaultora for the AI secrets nobody tells you.",
+      "caption": "Follow Vaultora for the AI secrets nobody tells you.",
+      "visual": {
+        "type": "cta",
+        "text": "AI secrets nobody tells you"
+      }
     }
   ]
 }

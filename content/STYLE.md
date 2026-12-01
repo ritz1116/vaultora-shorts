@@ -14,18 +14,18 @@ Channel: Vaultora (@the.vaultora). One Short per day, 30–45 seconds, posted at
 - Avoid: beginner definitions ("what is AI/a prompt"), hype without a how-to, investor/funding news,
   coding-heavy tutorials, anything that only works with an expensive plan (say so if a feature is paid).
 
-## Language: about 80% English, 20% Hindi
-- `say` (voice): mostly English sentences, with a short Hindi phrase in most lines, written in **Devanagari**
-  (e.g. "यही है AI hallucination।", "ये बहुत common है।"). English words stay in Latin script.
-- `caption` (on screen): the same line in Roman script (Hinglish), e.g. "Yahi hai AI hallucination."
-- Spell numbers as words in `say` ("Tip one", "five questions") so the voice reads them correctly.
+## Language: English only
+- `say` (voice): natural, spoken English. Short sentences. Spell numbers as words ("gemma three", "eight GB")
+  and write tricky names the way they are pronounced, so the voice reads them right.
+- `caption` (on screen): the same line, tidied for reading (digits, symbols and exact command names are fine).
+- Voice: Kokoro `af_heart` (set in scripts/tts.py; change with the VOICE variable).
 
 ## Shape (7–9 lines, 90–120 spoken words)
 1. Hook in the first line: a question or surprise the viewer recognises.
 2. The simple explanation (1–2 lines).
 3. Exactly how to use it (command, setting path, prompt), shown on screen.
 4. Why it matters / a concrete use case, plus one honest limit (cost, hardware, availability).
-5. Last line: "Follow Vaultora for AI secrets nobody tells you, रोज़।" (vary the wording).
+5. Last line: "Follow Vaultora for the AI secrets nobody tells you." (vary the wording).
 
 ## Formats (rotate, never the same twice in a row)
 `AI SECRET` (little-known tool/feature + how to use it) · `AI HACK` (power-user technique or workflow) · `AI vs AI` (which tool wins for a specific job) · `AI NEWS` (a real update from the last 14 days and exactly how to use it)
