@@ -1,52 +1,52 @@
 {
-  "id": "2026-12-02-ai-hallucination",
-  "format": "AI BASICS",
-  "title": "Why ChatGPT gives confident WRONG answers 🤯 #Shorts",
-  "description": "AI hallucination explained simply. Chatbots like ChatGPT, Gemini and Claude predict the next most likely word. They don't look facts up in a database, so they can sometimes make up an answer that sounds right but is wrong.\n\n3 simple tips:\n1. Ask for sources, and open them\n2. Tell it: \"If you're not sure, say I don't know\"\n3. Always double-check health, money and legal info\n\nFollow Vaultora for simple AI tips every day.\n\n#AI #ChatGPT #AIHallucination #AIBasics #Gemini #Claude #AITips",
-  "ig_caption": "Why does ChatGPT give confident WRONG answers? 🤯\n\nIt's called AI hallucination. AI predicts the next likely word, so sometimes it makes things up.\n\n✅ Ask for sources (and open them)\n✅ Say: \"If you're not sure, say I don't know\"\n✅ Double-check health, money & legal info\n\nSave this and share it with a friend who trusts AI blindly 😅\n\n#ai #chatgpt #aibasics #aitips #aihallucination #gemini #claude #techtips",
-  "telegram_caption": "🤯 Why does ChatGPT give confident WRONG answers?\n\nIt's called AI hallucination: AI predicts the next likely word, so sometimes it makes things up.\n\n3 tips:\n1️⃣ Ask for sources, and open them\n2️⃣ Say: \"If you're not sure, say I don't know\"\n3️⃣ Double-check health, money & legal info\n\n📌 Save karo, share karo!",
-  "tags": ["AI", "ChatGPT", "AI hallucination", "AI basics", "AI tips", "Gemini", "Claude"],
-  "factcheck": "Hallucination = LLMs producing fluent but false content; standard term. LLMs generate text by predicting likely next tokens rather than retrieving from a fact database (simplified but accurate for a basic audience). Invented citations/book titles are a well-documented hallucination type. Tips are general good practice; no product-specific claims.",
+  "id": "2026-12-02-ollama-offline-ai",
+  "format": "AI SECRET",
+  "title": "Run AI on your laptop — OFFLINE & free 🤫 #Shorts",
+  "description": "You can run ChatGPT-style AI on your own computer with Ollama: free, open source, works offline once a model is downloaded, and your prompts never leave your device.\n\nHow: install Ollama (Windows, Mac, Linux) → open terminal → ollama run gemma3\nTry other open models too: Llama, Qwen, DeepSeek.\nSmall models run on a normal laptop; bigger ones need more RAM.\n\nFollow Vaultora for AI secrets nobody tells you.\n\n#AI #Ollama #LocalAI #OfflineAI #Privacy #Llama #Gemma #AITools #TechTips",
+  "ig_caption": "Run AI on your laptop — OFFLINE & free 🤫\n\n🛠 Ollama (free, open source)\n💻 Windows · Mac · Linux\n⌨️ Type: ollama run gemma3\n📴 Works without internet after the first download\n🔒 Your prompts never leave your laptop\n\nPerfect for office docs & private notes.\nSave this & follow @the.vaultora for AI secrets 🔥\n\n#ai #ollama #localai #offlineai #aitools #privacy #techtips #llama #gemma",
+  "telegram_caption": "🤫 Run AI on your laptop — OFFLINE & free\n\n1️⃣ Install Ollama (free, open source): ollama.com\n2️⃣ Terminal mein: ollama run gemma3\n3️⃣ First download ke baad internet off — still works!\n\n🔒 Prompts never leave your device. Office docs, private notes ke liye perfect.\nOther models: Llama, Qwen, DeepSeek.\n\n📌 Save karo, share karo!",
+  "tags": ["Ollama", "local AI", "offline AI", "AI privacy", "Gemma", "Llama", "AI tools", "AI secrets"],
+  "factcheck": "Checked 1 Dec 2026: Ollama local runtime is free and open source (MIT), for Windows, macOS, Linux (ollama.com, techspot, gizmodo). Internet only needed to download models; then runs offline without sending prompts to the cloud (techspot). Supports Llama, Qwen, Gemma, DeepSeek, Mistral (techspot, toolfreebie). `ollama run gemma3` / gemma3:4b is a valid model tag (aiweekly guide). 8 GB RAM for small (≈3–4B) models is a common, conservative guideline; we say 'small models' only. Optional paid Ollama cloud plan exists, so we say the local app is free.",
   "lines": [
     {
-      "say": "Has ChatGPT ever given you a confident, but wrong answer? यही है AI hallucination।",
-      "caption": "Has ChatGPT ever given you a confident but wrong answer? Yahi hai AI hallucination.",
-      "visual": { "type": "title", "text": "AI *Hallucination*", "sub": "confident... but wrong" }
+      "say": "You can run ChatGPT style AI on your own laptop. No internet, no subscription, और data कहीं नहीं जाता।",
+      "caption": "You can run ChatGPT-style AI on your own laptop. No internet, no subscription, aur data kahin nahi jaata.",
+      "visual": { "type": "title", "text": "AI on your *laptop*", "sub": "offline · free · private" }
     },
     {
-      "say": "AI doesn't look up facts like a database. It predicts the next most likely word.",
-      "caption": "AI doesn't look up facts like a database. It predicts the next most likely word.",
-      "visual": { "type": "title", "text": "Predicts the *next word*", "sub": "not a fact database" }
+      "say": "The tool is called Ollama. It's free, open source, and works on Windows, Mac and Linux.",
+      "caption": "The tool is called Ollama. Free, open source, Windows, Mac and Linux.",
+      "visual": { "type": "list", "title": "Ollama", "items": ["Free & open source", "Windows · Mac · Linux", "No account needed"] }
     },
     {
-      "say": "So when it doesn't know something, it can still write an answer that sounds right, पर होता गलत है।",
-      "caption": "So even when it doesn't know, it writes an answer that sounds right, par hota galat hai.",
-      "visual": { "type": "chat", "you": "Suggest 3 books on this topic", "ai": "Sure! 1. \"The AI Mindset\" (2019)..." }
+      "say": "Install it, open the terminal, and type ollama run gemma three. Model एक ही बार download होगा।",
+      "caption": "Install it, open the terminal, type: ollama run gemma3. Model ek hi baar download hoga.",
+      "visual": { "type": "prompt", "label": "Terminal mein type karo", "text": "ollama run gemma3" }
     },
     {
-      "say": "Fake book names, wrong dates, made up links. ये बहुत common है।",
-      "caption": "Fake book names, wrong dates, made-up links. Ye bahut common hai.",
-      "visual": { "type": "list", "title": "Common mistakes", "items": ["Fake book names", "Wrong dates", "Made-up links"] }
+      "say": "After that, switch off your wifi. It still answers, because everything runs on your laptop.",
+      "caption": "After that, switch off your wifi. It still answers, everything runs on your laptop.",
+      "visual": { "type": "compare", "left": { "label": "Cloud AI", "text": "Prompts go to servers" }, "right": { "label": "Ollama", "text": "Stays on your laptop" } }
     },
     {
-      "say": "Tip one. Ask for sources, and actually open the links.",
-      "caption": "Tip 1: Ask for sources, and actually open the links.",
-      "visual": { "type": "prompt", "label": "Tip 1 · Type this", "text": "Give me a source for every fact." }
+      "say": "So office documents, client data, personal notes, सब private रहकर summarize हो सकते हैं।",
+      "caption": "Office documents, client data, personal notes, sab private rehkar summarize ho sakte hain.",
+      "visual": { "type": "list", "title": "Use it for", "items": ["Office documents", "Client data", "Personal notes"] }
     },
     {
-      "say": "Tip two. Tell it, if you are not sure, just say I don't know.",
-      "caption": "Tip 2: Tell it, \"If you're not sure, just say I don't know.\"",
-      "visual": { "type": "prompt", "label": "Tip 2 · Type this", "text": "If you're not sure, say \"I don't know\"." }
+      "say": "Small models run fine on a normal laptop. बड़े models के लिए ज़्यादा RAM चाहिए।",
+      "caption": "Small models run fine on a normal laptop. Bade models ke liye zyada RAM chahiye.",
+      "visual": { "type": "stat", "value": "8 GB", "label": "RAM is enough for small models" }
     },
     {
-      "say": "Tip three. Health, money, या law की बात हो, तो हमेशा double check करो।",
-      "caption": "Tip 3: Health, money ya law ki baat ho, toh hamesha double-check karo.",
-      "visual": { "type": "chips", "items": ["Health", "Money", "Law"] }
+      "say": "And you can try other open models too, like Llama, Qwen and DeepSeek, बिल्कुल free।",
+      "caption": "Try other open models too: Llama, Qwen, DeepSeek, bilkul free.",
+      "visual": { "type": "chips", "items": ["Llama", "Qwen", "DeepSeek"] }
     },
     {
-      "say": "Follow Vaultora for simple AI tips, रोज़।",
-      "caption": "Follow Vaultora for simple AI tips, roz.",
-      "visual": { "type": "cta", "text": "Simple AI tips, every day" }
+      "say": "Follow Vaultora for AI secrets that nobody tells you, रोज़।",
+      "caption": "Follow Vaultora for AI secrets nobody tells you, roz.",
+      "visual": { "type": "cta", "text": "AI secrets nobody tells you" }
     }
   ]
 }

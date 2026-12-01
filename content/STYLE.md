@@ -3,13 +3,16 @@
 Channel: Vaultora (@the.vaultora). One Short per day, 30–45 seconds, posted at 10:00 IST.
 
 ## Audience and level
-- Everyday people in India who use AI apps but are not tech experts.
-- **Basic to medium level only.** Explain like to a smart friend. No jargon without a one-line meaning.
-- Good topics: what an AI term means (tokens, prompts, hallucination, context window, AI agents),
-  how to do a common task with AI (study, resume, email, trip plan, photo edit),
-  simple prompt tricks, safe use (privacy, scams, deepfakes), "X vs Y" between popular free tools,
-  and big AI news *explained simply* (only when it matters to normal users).
-- Avoid: coding tutorials, model benchmarks, investor/funding news, anything needing a paid tool to try.
+- Curious people in India who already use ChatGPT/Gemini and want to get ahead.
+- **Advanced but very practical: things that are happening in AI right now that most people don't know.**
+  Each video must leave the viewer with something they can *do* today (a tool, setting, command, workflow or prompt).
+- Good topics: hidden features and settings in popular AI apps, open-source / local AI (Ollama, LM Studio),
+  AI agents and automations normal people can set up, new model releases and what they unlock in practice,
+  power-user prompt techniques (system prompts, few-shot, structured output), AI for research and data,
+  privacy controls (training opt-outs, temporary chats), AI video/voice/image tools with real free tiers,
+  and "most people use X wrong" explainers.
+- Avoid: beginner definitions ("what is AI/a prompt"), hype without a how-to, investor/funding news,
+  coding-heavy tutorials, anything that only works with an expensive plan (say so if a feature is paid).
 
 ## Language: about 80% English, 20% Hindi
 - `say` (voice): mostly English sentences, with a short Hindi phrase in most lines, written in **Devanagari**
@@ -20,12 +23,12 @@ Channel: Vaultora (@the.vaultora). One Short per day, 30–45 seconds, posted at
 ## Shape (7–9 lines, 90–120 spoken words)
 1. Hook in the first line: a question or surprise the viewer recognises.
 2. The simple explanation (1–2 lines).
-3. An example (chat / compare visual).
-4. 2–3 practical tips the viewer can try today.
-5. Last line: "Follow Vaultora for simple AI tips, रोज़।" (vary the wording).
+3. Exactly how to use it (command, setting path, prompt), shown on screen.
+4. Why it matters / a concrete use case, plus one honest limit (cost, hardware, availability).
+5. Last line: "Follow Vaultora for AI secrets nobody tells you, रोज़।" (vary the wording).
 
 ## Formats (rotate, never the same twice in a row)
-`AI BASICS` (explain a term) · `AI TRICK` (one practical hack) · `AI vs AI` (compare two free tools) · `AI NEWS` (simple explainer of a real, dated update)
+`AI SECRET` (little-known tool/feature + how to use it) · `AI HACK` (power-user technique or workflow) · `AI vs AI` (which tool wins for a specific job) · `AI NEWS` (a real update from the last 14 days and exactly how to use it)
 
 ## Visual types
 `title` (text with *highlight*, sub) · `prompt` (label, text) · `list` (title, items ≤4) · `chat` (you, ai) ·
