@@ -34,5 +34,6 @@ run("git", ["config", "user.name", "vaultora-bot"]);
 run("git", ["config", "user.email", "vaultora-bot@users.noreply.github.com"]);
 run("git", ["mv", qPath, `content/posted/${date}.json`]);
 run("git", ["commit", "-m", `Rendered ${tag}`]);
+run("git", ["pull", "--rebase", "-q"]);
 run("git", ["push"]);
 console.log(`published ${tag}`);

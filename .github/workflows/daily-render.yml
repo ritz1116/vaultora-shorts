@@ -1,15 +1,22 @@
 name: daily-render
 
-# Renders today's Short early in the morning and publishes it as a GitHub release
-# (ep-YYYY-MM-DD with video.mp4 + meta.json). Make picks it up at the posting time
-# and posts it to YouTube, Instagram, Facebook and Telegram.
+# Renders queued Shorts AHEAD of time and publishes each as a GitHub release
+# (ep-YYYY-MM-DD with video.mp4 + meta.json). Make posts today's release at 10:00 IST.
+# Triggers:
+#  - push to content/queue: render every new script right away (main path; no reliance on cron)
+#  - schedule: backup sweeps in case anything was missed (GitHub's timer can be late or skip)
+#  - manual: render one date, or everything pending
 on:
+  push:
+    branches: [main]
+    paths: ["content/queue/**"]
   schedule:
-    - cron: "30 0 * * *"   # 06:00 IST; GitHub may start late, so this leaves hours of slack
+    - cron: "30 0 * * *"   # 06:00 IST backup sweep
+    - cron: "15 3 * * *"   # 08:45 IST backup sweep
   workflow_dispatch:
     inputs:
       date:
-        description: "Episode date (YYYY-MM-DD). Empty = today in India time"
+        description: "Episode date (YYYY-MM-DD). Empty = all pending episodes"
         required: false
 
 permissions:
@@ -22,39 +29,46 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pick episode date
+      - name: Find episodes to render
         id: d
-        run: |
-          D="${{ github.event.inputs.date }}"
-          [ -z "$D" ] && D=$(TZ=Asia/Kolkata date +%F)
-          echo "date=$D" >> "$GITHUB_OUTPUT"
-          if [ ! -f "content/queue/$D.json" ]; then
-            echo "No script queued for $D. Nothing to render."; echo "skip=1" >> "$GITHUB_OUTPUT"
-          elif gh release view "ep-$D" >/dev/null 2>&1; then
-            echo "ep-$D already published."; echo "skip=1" >> "$GITHUB_OUTPUT"
-          fi
         env:
           GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(TZ=Asia/Kolkata date +%F)
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            CANDIDATES="${{ github.event.inputs.date }}"
+          else
+            CANDIDATES=$(ls content/queue/*.json 2>/dev/null | xargs -n1 basename | sed 's/\.json$//' | sort)
+          fi
+          TODO=""
+          for D in $CANDIDATES; do
+            [ -f "content/queue/$D.json" ] || { echo "no script for $D"; continue; }
+            [[ "${D:0:10}" < "$TODAY" ]] && { echo "skip past $D"; continue; }
+            gh release view "ep-$D" >/dev/null 2>&1 && { echo "already published ep-$D"; continue; }
+            TODO="$TODO $D"
+          done
+          echo "todo=$TODO" >> "$GITHUB_OUTPUT"
+          echo "To render:$TODO"
 
       - uses: actions/setup-node@v4
-        if: steps.d.outputs.skip != '1'
+        if: steps.d.outputs.todo != ''
         with: { node-version: 22, cache: npm }
 
       - uses: actions/setup-python@v5
-        if: steps.d.outputs.skip != '1'
+        if: steps.d.outputs.todo != ''
         with: { python-version: "3.12" }
 
       - name: Cache voice model
-        if: steps.d.outputs.skip != '1'
+        if: steps.d.outputs.todo != ''
         uses: actions/cache@v4
         with: { path: models, key: kokoro-v1.0 }
 
       - name: Install
-        if: steps.d.outputs.skip != '1'
+        if: steps.d.outputs.todo != ''
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
           pip install -q kokoro-onnx==0.6.1 soundfile numpy
@@ -63,10 +77,17 @@ jobs:
           [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           [ -f models/voices-v1.0.bin ] || curl -sSL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 
-      - name: Render and publish
-        if: steps.d.outputs.skip != '1'
+      - name: Render and publish (soonest first)
+        if: steps.d.outputs.todo != ''
         env:
           GH_TOKEN: ${{ github.token }}
           CHROME_PATH: /usr/bin/google-chrome
           PYTHON: python
-        run: node scripts/daily.mjs "${{ steps.d.outputs.date }}"
+        run: |
+          FAILED=""
+          for D in ${{ steps.d.outputs.todo }}; do
+            echo "::group::$D"
+            node scripts/daily.mjs "$D" || FAILED="$FAILED $D"
+            echo "::endgroup::"
+          done
+          [ -z "$FAILED" ] || { echo "Failed:$FAILED"; exit 1; }
