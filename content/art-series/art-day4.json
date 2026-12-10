@@ -1,0 +1,81 @@
+{
+  "id": "art-day4",
+  "format": "ART 0 TO Z · DAY 4",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, nostalgic emotional mood, in the spirit of modern Indian storybook art",
+    "character": "Aarav, a 22-year-old Indian man, slim, wavy black hair, light stubble, round black glasses, mustard-yellow kurta over blue jeans"
+  },
+  "title": "Same clips, same song… ek pe rongte kyun? 🎵 #Shorts",
+  "description": "Viral Art Reel 0 to Z — Day 4: Song 🎵\nHar cut beat pe. Sabse emotional scene song ki hook line pe. Song Instagram ki music library se lagao.\n\nComment ART aur trending songs list DM mein milegi!\n\nViral Art Reel 0 to Z: Vaultora pe 6 din ki series.\n\n#AIArt #AIReels #Illustration #ReelsIndia #Hinglish #Vaultora",
+  "ig_caption": "Viral Art Reel 0 to Z — Day 4: Song 🎵\nHar cut beat pe. Sabse emotional scene song ki hook line pe. Song Instagram ki music library se lagao.\n\nComment ART aur trending songs list DM mein milegi!\n\nFollow @the.vaultora 🎨\n\n#aiart #aireels #illustration #reelsindia #hinglish #vaultora",
+  "tags": [
+    "AI art",
+    "AI reels",
+    "illustration",
+    "Hinglish",
+    "Vaultora",
+    "editing"
+  ],
+  "factcheck": "Teaching series, general how-to. No product prices or limits are stated. Tool names are examples only.",
+  "lines": [
+    {
+      "say": "Day four. Same clips, same song। एक boring लगती है, एक पे रोंगटे खड़े हो जाते हैं। क्यों?",
+      "caption": "Day 4. Same clips, same song. Ek boring lagti hai, ek pe rongte khade ho jaate hain. Kyun?",
+      "visual": {
+        "type": "scene",
+        "image": "d4-hook",
+        "prompt": "Aarav with headphones sitting on a terrace at night, fairy lights, looking up at the full moon",
+        "text": "Day 4: *Song*"
+      }
+    },
+    {
+      "say": "क्योंकि हर cut beat पे होता है।",
+      "caption": "Kyunki har cut beat pe hota hai.",
+      "visual": {
+        "type": "title",
+        "text": "Har cut *beat* pe"
+      }
+    },
+    {
+      "say": "और सबसे emotional scene वहीं रखो, जहाँ song की सबसे famous line आती है।",
+      "caption": "Aur sabse emotional scene wahin rakho, jahan song ki sabse famous line aati hai.",
+      "visual": {
+        "type": "title",
+        "text": "Hook line = *best scene*",
+        "sub": "sabse emotional moment"
+      }
+    },
+    {
+      "say": "एक tip। Video बिना song के export करो, और song Instagram की music library से add करो।",
+      "caption": "Ek tip. Video bina song ke export karo, aur song Instagram ki music library se add karo.",
+      "visual": {
+        "type": "list",
+        "title": "Song tip",
+        "items": [
+          "Bina song export",
+          "Instagram pe upload",
+          "Add audio se song"
+        ]
+      }
+    },
+    {
+      "say": "Trending songs की list चाहिए? Comment करो ART।",
+      "caption": "Trending songs ki list chahiye? Comment karo ART.",
+      "visual": {
+        "type": "title",
+        "text": "Comment *ART*",
+        "sub": "trending songs list"
+      }
+    },
+    {
+      "say": "Follow करो, कल last day।",
+      "caption": "Follow karo, kal last day.",
+      "visual": {
+        "type": "cta",
+        "text": "Kal Day 5: Viral"
+      }
+    }
+  ]
+}

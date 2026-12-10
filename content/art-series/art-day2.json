@@ -1,0 +1,101 @@
+{
+  "id": "art-day2",
+  "format": "ART 0 TO Z · DAY 2",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, nostalgic emotional mood, in the spirit of modern Indian storybook art",
+    "character": "Aarav, a 22-year-old Indian man, slim, wavy black hair, light stubble, round black glasses, mustard-yellow kurta over blue jeans"
+  },
+  "title": "1 reel = 1 emotion. Scenes aise banao 🎬 #Shorts",
+  "description": "Viral Art Reel 0 to Z — Day 2: Scenes 🎬\nEk moment chuno, 5 scenes mein todo. End wala scene dil tod de.\n\nComment ART aur scene template DM mein milega!\n\nViral Art Reel 0 to Z: Vaultora pe 6 din ki series.\n\n#AIArt #AIReels #Illustration #ReelsIndia #Hinglish #Vaultora",
+  "ig_caption": "Viral Art Reel 0 to Z — Day 2: Scenes 🎬\nEk moment chuno, 5 scenes mein todo. End wala scene dil tod de.\n\nComment ART aur scene template DM mein milega!\n\nFollow @the.vaultora 🎨\n\n#aiart #aireels #illustration #reelsindia #hinglish #vaultora",
+  "tags": [
+    "AI art",
+    "AI reels",
+    "illustration",
+    "Hinglish",
+    "Vaultora",
+    "storyboard"
+  ],
+  "factcheck": "Teaching series, general how-to. No product prices or limits are stated. Tool names are examples only.",
+  "lines": [
+    {
+      "say": "Day two. एक reel, एक emotion। प्यार, nostalgia, या पापा की याद। सिर्फ़ एक।",
+      "caption": "Day 2. Ek reel, ek emotion. Pyaar, nostalgia, ya Papa ki yaad. Sirf ek.",
+      "visual": {
+        "type": "title",
+        "text": "Day 2: *Scenes*",
+        "sub": "1 reel = 1 emotion"
+      }
+    },
+    {
+      "say": "पहले एक moment चुनो। जैसे, hostel का last day।",
+      "caption": "Pehle ek moment chuno. Jaise, hostel ka last day.",
+      "visual": {
+        "type": "title",
+        "text": "Moment *chuno*",
+        "sub": "jaise: hostel ka last din"
+      }
+    },
+    {
+      "say": "उसे पाँच scenes में तोड़ो। शुरुआत normal।",
+      "caption": "Use 5 scenes mein todo. Shuruaat normal.",
+      "visual": {
+        "type": "scene",
+        "image": "d2-s1",
+        "prompt": "Aarav packing a suitcase in a messy hostel room, posters on the wall, afternoon light through the window",
+        "text": "Scene 1"
+      }
+    },
+    {
+      "say": "बीच में यादें।",
+      "caption": "Beech mein yaadein.",
+      "visual": {
+        "type": "scene",
+        "image": "d2-s2",
+        "prompt": "Aarav laughing with three friends on hostel stairs at night, sharing a pot of maggi, warm tube light",
+        "text": "Beech mein *yaadein*",
+        "motion": "left"
+      }
+    },
+    {
+      "say": "और end में वो एक scene, जो दिल तोड़ दे।",
+      "caption": "Aur end mein woh ek scene, jo dil tod de.",
+      "visual": {
+        "type": "scene",
+        "image": "d2-s3",
+        "prompt": "Aarav looking out of a bus window with teary eyes, the hostel building fading behind, golden hour",
+        "text": "Last scene",
+        "sub": "jo dil tod de",
+        "motion": "out"
+      }
+    },
+    {
+      "say": "हर scene में master prompt और character same रखो। बस जगह और action बदलो।",
+      "caption": "Har scene mein master prompt aur character same rakho. Bas jagah aur action badlo.",
+      "visual": {
+        "type": "title",
+        "text": "Same prompt, *naya scene*",
+        "sub": "character same rahega"
+      }
+    },
+    {
+      "say": "Scene planning template चाहिए? Comment करो ART।",
+      "caption": "Scene planning template chahiye? Comment karo ART.",
+      "visual": {
+        "type": "title",
+        "text": "Comment *ART*",
+        "sub": "scene template DM mein"
+      }
+    },
+    {
+      "say": "Follow करो, कल Day three।",
+      "caption": "Follow karo, kal Day 3.",
+      "visual": {
+        "type": "cta",
+        "text": "Kal Day 3: Motion"
+      }
+    }
+  ]
+}

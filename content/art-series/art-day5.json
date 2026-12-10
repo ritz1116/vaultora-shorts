@@ -1,0 +1,92 @@
+{
+  "id": "art-day5",
+  "format": "ART 0 TO Z · DAY 5",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, nostalgic emotional mood, in the spirit of modern Indian storybook art",
+    "character": "Aarav, a 22-year-old Indian man, slim, wavy black hair, light stubble, round black glasses, mustard-yellow kurta over blue jeans"
+  },
+  "title": "Reel ban gayi. Ab viral kaise ho? 🚀 #Shorts",
+  "description": "Viral Art Reel 0 to Z — Day 5: Viral 🚀\nSabse strong scene pehle. Aisi reel banao jo log forward karein. Apna naam watermark karo.\n\nFree prompt pack: comment ART. Apni custom reel: DM ORDER.\n\nViral Art Reel 0 to Z: Vaultora pe 6 din ki series.\n\n#AIArt #AIReels #Illustration #ReelsIndia #Hinglish #Vaultora",
+  "ig_caption": "Viral Art Reel 0 to Z — Day 5: Viral 🚀\nSabse strong scene pehle. Aisi reel banao jo log forward karein. Apna naam watermark karo.\n\nFree prompt pack: comment ART. Apni custom reel: DM ORDER.\n\nFollow @the.vaultora 🎨\n\n#aiart #aireels #illustration #reelsindia #hinglish #vaultora",
+  "tags": [
+    "AI art",
+    "AI reels",
+    "illustration",
+    "Hinglish",
+    "Vaultora",
+    "viral posting"
+  ],
+  "factcheck": "Teaching series, general how-to. No product prices or limits are stated. Tool names are examples only.",
+  "lines": [
+    {
+      "say": "Day five. Reel बन गई। अब पहले दो second में ही तय होता है कि लोग रुकेंगे या नहीं।",
+      "caption": "Day 5. Reel ban gayi. Ab pehle 2 second mein hi tay hota hai ki log rukenge ya nahi.",
+      "visual": {
+        "type": "title",
+        "text": "Day 5: *Viral*",
+        "sub": "pehle 2 second"
+      }
+    },
+    {
+      "say": "तो सबसे strong scene पहले दिखाओ, और एक line का hook।",
+      "caption": "Toh sabse strong scene pehle dikhao, aur ek line ka hook.",
+      "visual": {
+        "type": "scene",
+        "image": "d5-hook",
+        "prompt": "An elderly Indian father sitting alone on a wooden bench outside an old house, holding a cup of tea, soft morning light",
+        "text": "Papa ne kabhi *bola nahi*…",
+        "motion": "in",
+        "character": false
+      }
+    },
+    {
+      "say": "ऐसी reel बनाओ जो लोग किसी को भेजें। Family group में forward होगी, तब reach आएगी।",
+      "caption": "Aisi reel banao jo log kisi ko bhejein. Family group mein forward hogi, tab reach aayegi.",
+      "visual": {
+        "type": "title",
+        "text": "Share > *Like*",
+        "sub": "family group mein forward"
+      }
+    },
+    {
+      "say": "अपना नाम reel पे ज़रूर लगाओ, ताकि forward होने पे भी लोग आपको ढूँढ लें।",
+      "caption": "Apna naam reel pe zaroor lagao, taaki forward hone pe bhi log aapko dhoondh lein.",
+      "visual": {
+        "type": "title",
+        "text": "Naam *watermark* karo"
+      }
+    },
+    {
+      "say": "और खुद नहीं बनाना? आपकी photo से आपकी अपनी reel हम बना देंगे।",
+      "caption": "Aur khud nahi banana? Aapki photo se aapki apni reel hum bana denge.",
+      "visual": {
+        "type": "scene",
+        "image": "d5-custom",
+        "prompt": "An Indian couple in their thirties dancing slowly in their living room, warm lamp light, an anniversary cake on the table",
+        "text": "Aapki *apni* reel",
+        "sub": "birthday · anniversary",
+        "motion": "out",
+        "character": false
+      }
+    },
+    {
+      "say": "Free prompt pack के लिए comment करो ART, और custom reel के लिए DM करो ORDER।",
+      "caption": "Free prompt pack ke liye comment karo ART, aur custom reel ke liye DM karo ORDER.",
+      "visual": {
+        "type": "title",
+        "text": "Comment *ART*",
+        "sub": "custom reel? DM ORDER"
+      }
+    },
+    {
+      "say": "Follow करो Vaultora, और अपनी पहली reel बनाओ।",
+      "caption": "Follow karo Vaultora, aur apni pehli reel banao.",
+      "visual": {
+        "type": "cta",
+        "text": "Ab aapki baari!"
+      }
+    }
+  ]
+}

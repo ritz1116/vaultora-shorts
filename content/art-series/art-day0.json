@@ -1,0 +1,93 @@
+{
+  "id": "art-day0",
+  "format": "ART 0 TO Z · DAY 0",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, nostalgic emotional mood, in the spirit of modern Indian storybook art",
+    "character": "Aarav, a 22-year-old Indian man, slim, wavy black hair, light stubble, round black glasses, mustard-yellow kurta over blue jeans"
+  },
+  "title": "Aisi reels pe 18M views… ab aap bhi banao 🎨 #Shorts",
+  "description": "Viral Art Reel 0 to Z — Day 0 🎨\nNa face, na camera. Agle 5 din step by step seekho aisi reels kaise banti hain.\n\nComment ART aur free prompt pack DM mein milega!\n\nViral Art Reel 0 to Z: Vaultora pe 6 din ki series.\n\n#AIArt #AIReels #Illustration #ReelsIndia #Hinglish #Vaultora",
+  "ig_caption": "Viral Art Reel 0 to Z — Day 0 🎨\nNa face, na camera. Agle 5 din step by step seekho aisi reels kaise banti hain.\n\nComment ART aur free prompt pack DM mein milega!\n\nFollow @the.vaultora 🎨\n\n#aiart #aireels #illustration #reelsindia #hinglish #vaultora",
+  "tags": [
+    "AI art",
+    "AI reels",
+    "illustration",
+    "Hinglish",
+    "Vaultora",
+    "viral reels"
+  ],
+  "factcheck": "Teaching series, general how-to. No product prices or limits are stated. Tool names are examples only.",
+  "lines": [
+    {
+      "say": "ऐसी reels पे अठारह million तक views आते हैं।",
+      "caption": "Aisi reels pe 18 million tak views aate hain.",
+      "visual": {
+        "type": "scene",
+        "image": "d0-hook",
+        "prompt": "Aarav sitting on a rooftop at dusk with a cup of chai, city lights glowing behind him, wind in his hair",
+        "text": "*18M* views",
+        "sub": "aisi reels pe"
+      }
+    },
+    {
+      "say": "ना face दिखाना, ना camera चाहिए।",
+      "caption": "Na face dikhana, na camera chahiye.",
+      "visual": {
+        "type": "title",
+        "text": "No face. *No camera.*"
+      }
+    },
+    {
+      "say": "अगले पाँच दिन, Vaultora पे सीखो ये reels step by step कैसे बनती हैं।",
+      "caption": "Agle 5 din, Vaultora pe seekho ye reels step by step kaise banti hain.",
+      "visual": {
+        "type": "title",
+        "text": "Art Reel *0 to Z*",
+        "sub": "5 din · step by step"
+      }
+    },
+    {
+      "say": "Style, scenes, motion, song, और posting. सब कुछ।",
+      "caption": "Style, scenes, motion, song aur posting. Sab kuch.",
+      "visual": {
+        "type": "list",
+        "title": "5 din mein",
+        "items": [
+          "Style & character",
+          "Scenes",
+          "Motion",
+          "Song & posting"
+        ]
+      }
+    },
+    {
+      "say": "और ये scene भी AI से ही बना है।",
+      "caption": "Aur ye scene bhi AI se hi bana hai.",
+      "visual": {
+        "type": "scene",
+        "image": "d0-sample",
+        "prompt": "Aarav on a railway platform waving goodbye to his mother through a train window, warm evening light, steam and soft bokeh",
+        "motion": "out"
+      }
+    },
+    {
+      "say": "Comment करो ART, और free prompt pack सीधा DM में।",
+      "caption": "Comment karo ART, aur free prompt pack seedha DM mein.",
+      "visual": {
+        "type": "title",
+        "text": "Comment *ART*",
+        "sub": "free prompt pack DM mein"
+      }
+    },
+    {
+      "say": "Follow कर लो, कल Day one है।",
+      "caption": "Follow kar lo, kal Day 1 hai.",
+      "visual": {
+        "type": "cta",
+        "text": "Kal Day 1. Miss mat karna!"
+      }
+    }
+  ]
+}

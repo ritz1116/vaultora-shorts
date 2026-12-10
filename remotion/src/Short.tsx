@@ -12,7 +12,9 @@ export type Visual =
   | { type: "compare"; left: { label: string; text: string }; right: { label: string; text: string } }
   | { type: "chips"; items: string[] }
   | { type: "stat"; value: string; label: string }
-  | { type: "cta"; text: string };
+  | { type: "cta"; text: string }
+  // full-screen illustration (made by scripts/images.py) with a slow camera move and optional text
+  | { type: "scene"; image: string; prompt: string; text?: string; sub?: string; motion?: "in" | "out" | "left" | "right"; character?: boolean };
 
 export type Line = { say: string; caption: string; visual: Visual };
 export type Episode = { id: string; format: string; lines: Line[] };
@@ -221,6 +223,33 @@ const Cta: React.FC<{ text: string; handle: string }> = ({ text, handle }) => {
   );
 };
 
+// Full-screen scene: slow zoom/pan ("Ken Burns"), dark fade at top and bottom so text stays readable
+const SceneImage: React.FC<{ v: Extract<Visual, { type: "scene" }>; frames: number }> = ({ v, frames }) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f, [0, Math.max(1, frames)], [0, 1], { extrapolateRight: "clamp" });
+  const m = v.motion || "in";
+  const scale = m === "out" ? 1.18 - 0.12 * p : m === "in" ? 1.06 + 0.12 * p : 1.14;
+  const x = m === "left" ? 40 - 80 * p : m === "right" ? -40 + 80 * p : 0;
+  const s = useIn(4);
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <img src={staticFile(`build/scenes/${v.image}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover",
+        transform: `scale(${scale}) translateX(${x}px)` }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, ${C.bg}cc 0%, transparent 22%, transparent 55%, ${C.bg}f0 88%)` }} />
+      {v.text && (
+        <div style={{ position: "absolute", top: 250, left: 60, right: 60, textAlign: "center", fontFamily: FONT,
+          opacity: s, transform: `translateY(${(1 - s) * 30}px)` }}>
+          <div style={{ color: C.white, fontWeight: 800, fontSize: 96, lineHeight: 1.08, textShadow: "0 6px 30px rgba(0,0,0,0.85)" }}>
+            {v.text.split(/(\*[^*]+\*)/).map((part, i) => part.startsWith("*")
+              ? <span key={i} style={{ color: C.yellow }}>{part.slice(1, -1)}</span> : <span key={i}>{part}</span>)}</div>
+          {v.sub && <div style={{ color: C.white, fontWeight: 600, fontSize: 48, marginTop: 18, opacity: 0.9,
+            textShadow: "0 4px 18px rgba(0,0,0,0.9)" }}>{v.sub}</div>}
+        </div>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 const VisualView: React.FC<{ v: Visual; handle: string }> = ({ v, handle }) => {
   switch (v.type) {
     case "title": return <Title {...v} />;
@@ -231,6 +260,7 @@ const VisualView: React.FC<{ v: Visual; handle: string }> = ({ v, handle }) => {
     case "chips": return <Chips {...v} />;
     case "stat": return <Stat {...v} />;
     case "cta": return <Cta {...v} handle={handle} />;
+    case "scene": return null; // drawn full-screen by Short
   }
 };
 
@@ -264,23 +294,28 @@ export const Short: React.FC<Props> = ({ ep, timing, handle }) => {
     <AbsoluteFill style={{ background: C.bg }}>
       <style>{fontCss}</style>
       <Background />
-      <Header format={ep.format} progress={f / durationInFrames} />
       {ep.lines.map((line, i) => {
         // the first scene is on screen from frame 0, so the opening frame is never empty
         const from = i === 0 ? 0 : starts[i];
         const to = i + 1 < starts.length ? starts[i + 1] : durationInFrames;
         const dur = timing.lines[i].end - timing.lines[i].start;
+        const v = line.visual;
         return (
           <Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)} layout="none">
-            <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingBottom: 380 }}>
-              <SceneIn><VisualView v={line.visual} handle={handle} /></SceneIn>
-            </AbsoluteFill>
+            {v.type === "scene" ? (
+              <AbsoluteFill><SceneIn><SceneImage v={v} frames={to - from} /></SceneIn></AbsoluteFill>
+            ) : (
+              <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingBottom: 380 }}>
+                <SceneIn><VisualView v={v} handle={handle} /></SceneIn>
+              </AbsoluteFill>
+            )}
             <Sequence from={i === 0 ? starts[0] : 0} layout="none">
               <Caption text={line.caption} dur={dur} />
             </Sequence>
           </Sequence>
         );
       })}
+      <Header format={ep.format} progress={f / durationInFrames} />
       <Audio src={staticFile("build/voice.wav")} />
       <Audio src={staticFile("build/music.wav")} volume={0.13} />
     </AbsoluteFill>

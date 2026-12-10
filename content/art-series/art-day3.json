@@ -1,0 +1,85 @@
+{
+  "id": "art-day3",
+  "format": "ART 0 TO Z · DAY 3",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, nostalgic emotional mood, in the spirit of modern Indian storybook art",
+    "character": "Aarav, a 22-year-old Indian man, slim, wavy black hair, light stubble, round black glasses, mustard-yellow kurta over blue jeans"
+  },
+  "title": "Still image mein jaan kaise daalein? ✨ #Shorts",
+  "description": "Viral Art Reel 0 to Z — Day 3: Motion ✨\nImage-to-video tool mein sirf halki movement likho: baal, baarish, palkein. Badi movement se chehra bigadta hai.\n\nComment ART aur motion prompts DM mein milenge!\n\nViral Art Reel 0 to Z: Vaultora pe 6 din ki series.\n\n#AIArt #AIReels #Illustration #ReelsIndia #Hinglish #Vaultora",
+  "ig_caption": "Viral Art Reel 0 to Z — Day 3: Motion ✨\nImage-to-video tool mein sirf halki movement likho: baal, baarish, palkein. Badi movement se chehra bigadta hai.\n\nComment ART aur motion prompts DM mein milenge!\n\nFollow @the.vaultora 🎨\n\n#aiart #aireels #illustration #reelsindia #hinglish #vaultora",
+  "tags": [
+    "AI art",
+    "AI reels",
+    "illustration",
+    "Hinglish",
+    "Vaultora",
+    "image to video"
+  ],
+  "factcheck": "Teaching series, general how-to. No product prices or limits are stated. Tool names are examples only.",
+  "lines": [
+    {
+      "say": "Day three. ये image है। अब इसमें जान कैसे डालें?",
+      "caption": "Day 3. Ye image hai. Ab isme jaan kaise daalein?",
+      "visual": {
+        "type": "scene",
+        "image": "d3-rain",
+        "prompt": "Aarav standing under a streetlight in light rain holding a black umbrella, puddles reflecting warm light",
+        "text": "Day 3: *Motion*",
+        "motion": "in"
+      }
+    },
+    {
+      "say": "किसी image-to-video tool में image डालो, और बस छोटी सी movement लिखो।",
+      "caption": "Kisi image-to-video tool mein image daalo, aur bas chhoti si movement likho.",
+      "visual": {
+        "type": "title",
+        "text": "Image *to* video",
+        "sub": "chhoti si movement likho"
+      }
+    },
+    {
+      "say": "बड़ी movement मत माँगो, चेहरा बिगड़ जाता है। हल्की movement सबसे cinematic लगती है।",
+      "caption": "Badi movement mat maango, chehra bigad jaata hai. Halki movement sabse cinematic lagti hai.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Avoid",
+          "text": "running, dancing"
+        },
+        "right": {
+          "label": "Use",
+          "text": "hair, rain, blink"
+        }
+      }
+    },
+    {
+      "say": "हर scene का तीन से चार second का clip बनाओ। बस।",
+      "caption": "Har scene ka 3 se 4 second ka clip banao. Bas.",
+      "visual": {
+        "type": "stat",
+        "value": "3-4s",
+        "label": "har scene ka clip"
+      }
+    },
+    {
+      "say": "Motion prompts चाहिए? Comment करो ART।",
+      "caption": "Motion prompts chahiye? Comment karo ART.",
+      "visual": {
+        "type": "title",
+        "text": "Comment *ART*",
+        "sub": "motion prompts DM mein"
+      }
+    },
+    {
+      "say": "Follow करो, कल Day four।",
+      "caption": "Follow karo, kal Day 4.",
+      "visual": {
+        "type": "cta",
+        "text": "Kal Day 4: Song"
+      }
+    }
+  ]
+}

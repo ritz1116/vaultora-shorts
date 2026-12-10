@@ -1,0 +1,88 @@
+{
+  "id": "art-day1",
+  "format": "ART 0 TO Z · DAY 1",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, nostalgic emotional mood, in the spirit of modern Indian storybook art",
+    "character": "Aarav, a 22-year-old Indian man, slim, wavy black hair, light stubble, round black glasses, mustard-yellow kurta over blue jeans"
+  },
+  "title": "Viral art pages ka #1 secret: STYLE 🎨 #Shorts",
+  "description": "Viral Art Reel 0 to Z — Day 1: Style 🎨\nEk master prompt lock karo, ek character banao. Har reel ek jaisi dikhni chahiye.\n\nComment ART aur master prompt DM mein milega!\n\nViral Art Reel 0 to Z: Vaultora pe 6 din ki series.\n\n#AIArt #AIReels #Illustration #ReelsIndia #Hinglish #Vaultora",
+  "ig_caption": "Viral Art Reel 0 to Z — Day 1: Style 🎨\nEk master prompt lock karo, ek character banao. Har reel ek jaisi dikhni chahiye.\n\nComment ART aur master prompt DM mein milega!\n\nFollow @the.vaultora 🎨\n\n#aiart #aireels #illustration #reelsindia #hinglish #vaultora",
+  "tags": [
+    "AI art",
+    "AI reels",
+    "illustration",
+    "Hinglish",
+    "Vaultora",
+    "art style"
+  ],
+  "factcheck": "Teaching series, general how-to. No product prices or limits are stated. Tool names are examples only.",
+  "lines": [
+    {
+      "say": "Viral art pages का सबसे बड़ा secret? उनकी हर reel एक जैसी दिखती है।",
+      "caption": "Viral art pages ka sabse bada secret? Unki har reel ek jaisi dikhti hai.",
+      "visual": {
+        "type": "scene",
+        "image": "d1-hook",
+        "prompt": "Aarav painting at a wooden desk by an open window at night, warm lamp, sketches pinned on the wall",
+        "text": "Day 1: *Style*"
+      }
+    },
+    {
+      "say": "तो पहला step, अपना एक style lock करो। Colours, lighting, faces, सब fix।",
+      "caption": "Toh pehla step, apna ek style lock karo. Colours, lighting, faces, sab fix.",
+      "visual": {
+        "type": "title",
+        "text": "Ek *style* lock karo",
+        "sub": "colours · light · faces"
+      }
+    },
+    {
+      "say": "एक master prompt बनाओ, और ये line हर image में same रखो।",
+      "caption": "Ek master prompt banao, aur ye line har image mein same rakho.",
+      "visual": {
+        "type": "prompt",
+        "label": "Master prompt",
+        "text": "warm Indian illustration, soft golden light, expressive eyes, cinematic"
+      }
+    },
+    {
+      "say": "फिर एक character बनाओ। Same चेहरा, same कपड़े।",
+      "caption": "Phir ek character banao. Same chehra, same kapde.",
+      "visual": {
+        "type": "scene",
+        "image": "d1-char",
+        "prompt": "Close portrait of Aarav smiling softly, looking at the viewer, plain warm background",
+        "text": "Ek *character*",
+        "motion": "in"
+      }
+    },
+    {
+      "say": "लोग character से connect करते हैं, और उसकी अगली reel ढूँढते हैं।",
+      "caption": "Log character se connect karte hain, aur uski agli reel dhoondhte hain.",
+      "visual": {
+        "type": "title",
+        "text": "Log *character* se judte hain"
+      }
+    },
+    {
+      "say": "Master prompt चाहिए? Comment करो ART।",
+      "caption": "Master prompt chahiye? Comment karo ART.",
+      "visual": {
+        "type": "title",
+        "text": "Comment *ART*",
+        "sub": "master prompt DM mein"
+      }
+    },
+    {
+      "say": "Follow करो, कल Day two।",
+      "caption": "Follow karo, kal Day 2.",
+      "visual": {
+        "type": "cta",
+        "text": "Kal Day 2: Scenes"
+      }
+    }
+  ]
+}

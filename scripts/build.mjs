@@ -16,7 +16,11 @@ mkdirSync(buildDir, { recursive: true });
 mkdirSync("out", { recursive: true });
 const py = process.env.PYTHON || "python3";
 
-execFileSync(py, ["scripts/tts.py", epPath, buildDir], { stdio: "inherit" });
+// voice: Kokoro (free, default) or ElevenLabs when the episode says "voice": "elevenlabs"
+const tts = process.env.TTS || ep.voice || "kokoro";
+execFileSync(py, [tts === "elevenlabs" ? "scripts/tts_eleven.py" : tts === "silent" ? "scripts/tts_silent.py" : "scripts/tts.py", epPath, buildDir], { stdio: "inherit" });
+// illustrated scenes (Gemini), only for episodes that use "scene" visuals
+if (ep.lines.some((l) => l.visual?.type === "scene")) execFileSync(py, ["scripts/images.py", epPath, buildDir], { stdio: "inherit" });
 const timing = JSON.parse(readFileSync(`${buildDir}/timing.json`, "utf8"));
 execFileSync(py, ["scripts/music.py", String(timing.duration + 1), ep.id, `${buildDir}/music.wav`], { stdio: "inherit" });
 
