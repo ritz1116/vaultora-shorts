@@ -1,0 +1,24 @@
+{
+  "id": "sample-anniversary",
+  "format": "HAPPY ANNIVERSARY",
+  "layout": "gift",
+  "voice": "elevenlabs",
+  "voice_name": "Viraj",
+  "art": {
+    "style": "warm hand-painted Indian illustration, soft golden-hour light, gentle film grain, rich teal and saffron palette, expressive eyes, cinematic depth, tender romantic mood, in the spirit of modern Indian storybook art",
+    "character": "a married Indian couple in their early thirties, Rohan and Priya",
+    "photos": ["photos/1.jpg", "photos/2.jpg"]
+  },
+  "lines": [
+    {"say": "सात साल पहले, एक छोटी सी coffee shop में, एक कहानी शुरू हुई थी।", "caption": "Saat saal pehle, ek chhoti si coffee shop mein, ek kahani shuru hui thi.",
+     "visual": {"type": "scene", "image": "sa-1", "prompt": "The couple meeting for the first time in a small cosy coffee shop, rain on the window, shy smiles", "text": "Rohan *&* Priya"}},
+    {"say": "पहली बार बात करते हुए दोनों ही nervous थे।", "caption": "Pehli baar baat karte hue dono hi nervous the.",
+     "visual": {"type": "scene", "image": "sa-2", "prompt": "Close-up of the couple laughing nervously across a small table, two cups of coffee between them", "motion": "left"}},
+    {"say": "फिर आई शादी, नया घर, और हज़ारों छोटी छोटी यादें।", "caption": "Phir aayi shaadi, naya ghar, aur hazaaron chhoti chhoti yaadein.",
+     "visual": {"type": "scene", "image": "sa-3", "prompt": "The couple at their Indian wedding, garlands, marigold decorations, joyful family in soft focus behind them"}},
+    {"say": "हर सुबह की chai, हर शाम की बातें।", "caption": "Har subah ki chai, har shaam ki baatein.",
+     "visual": {"type": "scene", "image": "sa-4", "prompt": "The couple on their home balcony at sunset sharing chai, plants around them, city behind", "motion": "out"}},
+    {"say": "Happy anniversary, Priya। हर दिन तुम्हारे साथ, मेरी सबसे अच्छी कहानी है।", "caption": "Happy anniversary, Priya. Har din tumhare saath, meri sabse achhi kahani hai.",
+     "visual": {"type": "scene", "image": "sa-5", "prompt": "The couple holding hands under fairy lights at night, foreheads touching, warm glow", "text": "Happy *Anniversary*", "sub": "7 saal · aur hamesha"}}
+  ]
+}

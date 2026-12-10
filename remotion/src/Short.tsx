@@ -17,7 +17,8 @@ export type Visual =
   | { type: "scene"; image: string; prompt: string; text?: string; sub?: string; motion?: "in" | "out" | "left" | "right"; character?: boolean };
 
 export type Line = { say: string; caption: string; visual: Visual };
-export type Episode = { id: string; format: string; lines: Line[] };
+// layout "gift" = a custom reel for a customer: no channel header, only a small watermark
+export type Episode = { id: string; format: string; lines: Line[]; layout?: "short" | "gift" };
 export type Timing = { lines: { start: number; end: number }[]; duration: number };
 export type Props = { ep: Episode; timing: Timing; handle: string };
 
@@ -315,7 +316,12 @@ export const Short: React.FC<Props> = ({ ep, timing, handle }) => {
           </Sequence>
         );
       })}
-      <Header format={ep.format} progress={f / durationInFrames} />
+      {ep.layout === "gift" ? (
+        <div style={{ position: "absolute", top: 70, right: 60, fontFamily: FONT, fontWeight: 600, fontSize: 30,
+          color: C.white, opacity: 0.55, letterSpacing: 1, textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>{handle}</div>
+      ) : (
+        <Header format={ep.format} progress={f / durationInFrames} />
+      )}
       <Audio src={staticFile("build/voice.wav")} />
       <Audio src={staticFile("build/music.wav")} volume={0.13} />
     </AbsoluteFill>
