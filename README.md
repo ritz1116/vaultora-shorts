@@ -12,7 +12,7 @@ Local test: `pip install kokoro-onnx soundfile numpy && npm ci && node scripts/b
 ## Art reels (Hinglish, illustrated)
 
 Episodes in `content/art-series/` use two extra things:
-- `"voice": "elevenlabs"` → `scripts/tts_eleven.py` (needs secret `ELEVENLABS_API_KEY`; voice "Viraj" must be in *My Voices*, or set the repo variable `ELEVENLABS_VOICE_ID`).
+- `"voice": "elevenlabs"` → `scripts/tts_eleven.py` (needs secret `ELEVENLABS_API_KEY`; voice "Anant" (episode field `voice_name`) must be in *My Voices*, or set the repo variable `ELEVENLABS_VOICE_ID`).
 - `scene` visuals → `scripts/images.py` makes 9:16 illustrations with the Gemini API (secret `GEMINI_API_KEY`), all in the episode's `art.style`, with `art.character` kept consistent by passing the first scene as a reference.
 
 Review first: Actions → **art-test-render** → Run (episode `art-day0`). It publishes a pre-release `art-test-art-day0` with `video.mp4`; nothing is posted.

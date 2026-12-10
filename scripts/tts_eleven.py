@@ -6,7 +6,7 @@ Writes <out_dir>/voice.wav and <out_dir>/timing.json (start/end seconds per line
 Env:
   ELEVENLABS_API_KEY   required
   ELEVENLABS_VOICE_ID  optional; otherwise the voice is looked up by name in "My Voices"
-  ELEVENLABS_VOICE     name to look up (default "Viraj"); the episode's "voice_name" wins
+  ELEVENLABS_VOICE     name to look up (default "Anant"); the episode's "voice_name" wins
   ELEVENLABS_MODEL     default "eleven_multilingual_v2" (about 1 credit per character)
 Hinglish: write Hindi words in Devanagari and English words in Latin script, as in the Kokoro episodes.
 """
@@ -43,7 +43,7 @@ def voice_id():
     vid = os.environ.get("ELEVENLABS_VOICE_ID")
     if vid:
         return vid
-    name = ep.get("voice_name") or os.environ.get("ELEVENLABS_VOICE", "Viraj")
+    name = ep.get("voice_name") or os.environ.get("ELEVENLABS_VOICE", "Anant")
     res = json.loads(call("/v2/voices?" + urllib.parse.urlencode({"search": name, "page_size": 20})))
     for v in res.get("voices", []):
         if v["name"].lower().startswith(name.lower()):
